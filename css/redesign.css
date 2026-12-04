@@ -168,34 +168,6 @@
     .cine-caption { display: none; }
 }
 
-/* What one-to-one means: strip under the hero */
-.o2o-strip { background: var(--sky-dark); border-bottom: 1px solid rgba(58,80,107,.35); }
-.o2o-inner {
-    max-width: 80rem; margin: 0 auto; padding: 4.5rem 1.25rem;
-    display: grid; gap: 2.5rem;
-}
-@media (min-width: 1024px) {
-    .o2o-inner { grid-template-columns: 5fr 7fr; align-items: center; }
-}
-.o2o-kicker { color: var(--gold); font-size: .8rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
-.o2o-head h2 { font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(1.9rem, 3.4vw, 2.6rem); color: #fff; margin: .35rem 0 .8rem; line-height: 1.1; }
-.o2o-head p { color: #CBD5E1; font-size: 1.08rem; line-height: 1.7; }
-.o2o-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; counter-reset: o2o; }
-.o2o-list li {
-    display: flex; flex-direction: column; gap: .75rem;
-    padding: 1.35rem;
-    border-radius: 1rem;
-    background: rgba(28,37,65,.7);
-    border: 1px solid rgba(144,224,239,.14);
-    color: #E2E8F0; font-size: 1rem; line-height: 1.55;
-}
-.o2o-list i {
-    width: 2.6rem; height: 2.6rem; border-radius: .8rem;
-    display: flex; align-items: center; justify-content: center;
-    background: rgba(0,180,216,.15); color: var(--accent); font-size: 1.15rem;
-}
-@media (max-width: 520px) { .o2o-list { grid-template-columns: 1fr; } .o2o-list li { flex-direction: row; align-items: flex-start; } .o2o-list i { flex: none; } }
-
 @media (prefers-reduced-motion: reduce) {
     .cine-media img, .cine-scroll { animation: none; }
 }
@@ -433,3 +405,35 @@ body.has-dock footer { padding-bottom: 7rem; }
     .dock-wa { width: 2.8rem; height: 2.8rem; }
 }
 @media (prefers-reduced-motion: reduce) { .dock { transition: none; } }
+
+/* What one-to-one means: journey line over a sky photo */
+.o2a { position: relative; overflow: hidden; isolation: isolate; padding: 6.5rem 1.25rem; text-align: center; }
+.o2a-bg { position: absolute; inset: 0; z-index: -1; }
+.o2a-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.o2a-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,19,43,1) 0%, rgba(11,19,43,.78) 30%, rgba(11,19,43,.78) 70%, rgba(11,19,43,1) 100%); }
+.o2a-inner { max-width: 72rem; margin: 0 auto; }
+.o2a-kicker { color: #F2D57A; font-size: .8rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+.o2a h2 { font-family: Outfit, sans-serif; font-weight: 800; color: #fff; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.05; margin: .5rem 0 1rem; }
+.o2a-lede { max-width: 40rem; margin: 0 auto 4rem; color: #E2E8F0; font-size: 1.12rem; line-height: 1.7; }
+.o2a-line { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.o2a-line::before { content: ""; position: absolute; top: 2.25rem; left: 12.5%; right: 12.5%; height: 3px; border-radius: 3px;
+    background: linear-gradient(90deg, #00B4D8, #90E0EF 60%, #F2D57A); box-shadow: 0 0 18px rgba(0,180,216,.6); }
+.o2a-line li { position: relative; display: flex; flex-direction: column; align-items: center; }
+.o2a-dot { width: 4.5rem; height: 4.5rem; border-radius: 999px; display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem; color: #0B132B; background: #00B4D8; box-shadow: 0 0 0 8px rgba(11,19,43,.9), 0 0 40px rgba(0,180,216,.7);
+    transition: transform .25s ease; }
+.o2a-line li:last-child .o2a-dot { background: #F2D57A; box-shadow: 0 0 0 8px rgba(11,19,43,.9), 0 0 40px rgba(212,175,55,.6); }
+.o2a-line li:hover .o2a-dot { transform: scale(1.1) rotate(-6deg); }
+.o2a-when { margin-top: 1.3rem; font-size: .75rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #90E0EF; }
+.o2a-line h3 { font-family: Outfit, sans-serif; font-weight: 800; color: #fff; font-size: 1.35rem; margin: .35rem 0 .35rem; }
+.o2a-line p { color: #CBD5E1; font-size: 1rem; line-height: 1.55; max-width: 15rem; }
+@media (max-width: 767px) {
+    .o2a { text-align: left; padding: 4.5rem 1.25rem; }
+    .o2a-lede { margin: 0 0 2.5rem; }
+    .o2a-line { grid-template-columns: 1fr; gap: 1.75rem; }
+    .o2a-line::before { top: 1.5rem; bottom: 1.5rem; left: 1.75rem; right: auto; width: 3px; height: auto; background: linear-gradient(180deg, #00B4D8, #F2D57A); }
+    .o2a-line li { display: grid; grid-template-columns: 3.5rem 1fr; column-gap: 1.1rem; align-items: start; }
+    .o2a-dot { width: 3.5rem; height: 3.5rem; font-size: 1.25rem; grid-row: span 3; }
+    .o2a-when { margin-top: .2rem; }
+    .o2a-line h3 { margin: .1rem 0 .2rem; }
+}
