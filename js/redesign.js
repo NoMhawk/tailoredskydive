@@ -71,7 +71,7 @@
             '<button type="button" class="dock-pick hot" data-alt="15000" data-price="300">15,000ft<small>£300</small></button>' +
             '<span class="dock-total" hidden></span>' +
             '<a href="#calculator" class="dock-go"><span class="dock-go-label">Design your jump</span> <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>' +
-            '<a class="dock-wa" href="https://wa.me/447817976703" target="_blank" rel="noopener noreferrer" aria-label="Message Rich on WhatsApp"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i></a>' +
+            '<a class="dock-wa" href="https://wa.me/447817976703" target="_blank" rel="noopener noreferrer" aria-label="Message me on WhatsApp"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i></a>' +
         '</div>';
     document.body.appendChild(dock);
     document.body.classList.add('has-dock');
