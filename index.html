@@ -49,9 +49,10 @@
     <!-- Performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="/images/selfie.jpg" fetchpriority="high">
+    <link rel="preload" as="image" href="/images/view1.jpg" fetchpriority="high">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/redesign.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" referrerpolicy="no-referrer">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
 
@@ -463,67 +464,58 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header id="top" class="hero-bg min-h-[90vh] flex items-center relative overflow-hidden py-24">
-        <div class="absolute inset-0 bg-gradient-to-t from-skyDark via-transparent to-transparent opacity-90"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div class="lg:col-span-7 space-y-6">
-                <div class="inline-flex items-center space-x-2 bg-skyLight/30 border border-accentBlue/30 px-4 py-2 rounded-full text-sm font-medium text-accentCyan">
-                    <i aria-hidden="true" class="fa-solid fa-location-dot"></i>
-                    <span>Tandem skydiving at Dunkeswell, Devon</span>
-                </div>
-                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight text-white">
-                    Your Tandem Skydive in Devon, <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-accentBlue to-accentCyan">One-to-One with Rich.</span>
-                </h1>
-                <p class="text-xl text-gray-200 max-w-2xl font-light leading-relaxed">
-                    From your first message to your last photo, you deal with one instructor. <a href="/#rich" class="underline text-accentCyan hover:text-white"><strong class="font-medium">Rich Taylor</strong></a> answers your questions, briefs you at your pace and jumps with you from 10,000ft or 15,000ft over Devon.
-                </p>
-                
-                <!-- Key facts -->
-                <p class="text-base text-gray-200 font-medium pt-2"><i aria-hidden="true" class="fa-solid fa-circle-check text-accentBlue mr-1"></i> 10,000ft from £275 · 15,000ft from £300 · No deposit · Reply within 24 hours</p>
-
-            <!-- Hero Quick Quote Card -->
-            <div class="lg:col-span-5">
-                <div class="glass-card p-8 sm:p-10 rounded-3xl shadow-2xl relative border border-accentBlue/20">
-                    <div class="absolute -top-3 -right-3 bg-skyGold text-skyDark text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow">
-                        One-to-One
-                    </div>
-                    <h2 class="text-2xl font-bold text-white mb-3">What one-to-one means</h2>
-                    <p class="text-base text-gray-200 mb-6">Most tandems are run as a session, and you meet your instructor on the day. With Tailored Skydive, Rich is with you from your first question to your last photo.</p>
-                    
-                    <ul class="space-y-4 text-base text-gray-100 mb-8">
-                        <li class="flex items-start space-x-3">
-                            <i aria-hidden="true" class="fa-solid fa-circle-check text-accentBlue mt-1"></i>
-                            <span>Text, WhatsApp or call Rich directly from day one.</span>
-                        </li>
-                        <li class="flex items-start space-x-3">
-                            <i aria-hidden="true" class="fa-solid fa-circle-check text-accentBlue mt-1"></i>
-                            <span>A briefing at your pace, with every sensation explained first.</span>
-                        </li>
-                        <li class="flex items-start space-x-3">
-                            <i aria-hidden="true" class="fa-solid fa-circle-check text-accentBlue mt-1"></i>
-                            <span>A calm, balanced or full-on jump: you choose.</span>
-                        </li>
-                        <li class="flex items-start space-x-3">
-                            <i aria-hidden="true" class="fa-solid fa-circle-check text-accentBlue mt-1"></i>
-                            <span>Photos previewed after landing and sent the same day.</span>
-                        </li>
-                    </ul>
-
-                    <a href="/#calculator" class="block w-full text-center bg-skyLight hover:bg-skyLight/80 text-white font-semibold py-4 rounded-xl transition border border-accentBlue/30 text-base">
-                        See Prices &amp; Design Your Jump
-                    </a>
-                </div>
-            </div>
+    <!-- Hero Section: cinematic, height-first -->
+    <header id="top" class="cine-hero">
+        <div class="cine-media" aria-hidden="true">
+            <img src="/images/view1.jpg" width="1920" height="1440" alt="" fetchpriority="high" decoding="async">
         </div>
+        <div class="cine-shade" aria-hidden="true"></div>
+        <div class="cine-inner">
+            <p class="cine-eyebrow"><i aria-hidden="true" class="fa-solid fa-location-dot"></i> Dunkeswell Airfield, Devon</p>
+            <h1 class="cine-title">Your tandem skydive in Devon, <span>one-to-one with Rich.</span></h1>
+            <p class="cine-lede">From your first message to your last photo, you deal with one instructor. <a href="/#rich">Rich Taylor</a> answers your questions, briefs you at your pace and jumps with you from 10,000ft or 15,000ft over Devon.</p>
+
+            <p class="cine-pick-label" id="pick-label">Start with your height</p>
+            <div class="cine-pick" role="group" aria-labelledby="pick-label">
+                <a href="/#calculator" class="pick-tile" data-alt="10000" data-price="275">
+                    <span class="pick-ft">10,000ft</span>
+                    <span class="pick-meta">About 30 seconds of freefall</span>
+                    <span class="pick-price">£275 <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></span>
+                </a>
+                <a href="/#calculator" class="pick-tile pick-hot" data-alt="15000" data-price="300">
+                    <span class="pick-badge">Longest freefall</span>
+                    <span class="pick-ft">15,000ft</span>
+                    <span class="pick-meta">Up to about 60 seconds of freefall</span>
+                    <span class="pick-price">£300 <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+            <ul class="cine-trust">
+                <li><i aria-hidden="true" class="fa-solid fa-circle-check"></i> No deposit</li>
+                <li><i aria-hidden="true" class="fa-solid fa-circle-check"></i> Reply within 24 hours</li>
+                <li><i aria-hidden="true" class="fa-solid fa-circle-check"></i> Full refund with 72 hours&rsquo; notice</li>
+            </ul>
+        </div>
+        <p class="cine-caption"><i aria-hidden="true" class="fa-solid fa-camera"></i> Dunkeswell Airfield from freefall, with the coast on the horizon</p>
+        <a href="#main" class="cine-scroll" aria-label="Scroll to the next section"><i aria-hidden="true" class="fa-solid fa-chevron-down"></i></a>
     </header>
 
     <main id="main">
-        <figure class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
-            <img src="/images/tandem-skydive-devon.jpg" width="1024" height="749" alt="Tandem skydivers in freefall against a blue sky, the passenger shouting with joy" decoding="async" class="w-full h-auto rounded-3xl border border-skyLight/40 shadow-2xl">
-            <figcaption class="text-center text-sm text-gray-300 mt-3">A tandem skydive from Dunkeswell, Devon with Rich Taylor</figcaption>
-        </figure>
-
+        <!-- What one-to-one means (moved out of the hero into a strip) -->
+        <section class="o2o-strip" aria-labelledby="o2o-title">
+            <div class="o2o-inner">
+                <div class="o2o-head">
+                    <p class="o2o-kicker">One-to-one</p>
+                    <h2 id="o2o-title">What one-to-one means</h2>
+                    <p>Most tandems are run as a session, and you meet your instructor on the day. With Tailored Skydive, Rich is with you from your first question to your last photo.</p>
+                </div>
+                <ol class="o2o-list">
+                    <li><i aria-hidden="true" class="fa-brands fa-whatsapp"></i><span>Text, WhatsApp or call Rich directly from day one.</span></li>
+                    <li><i aria-hidden="true" class="fa-solid fa-comments"></i><span>A briefing at your pace, with every sensation explained first.</span></li>
+                    <li><i aria-hidden="true" class="fa-solid fa-sliders"></i><span>A calm, balanced or full-on jump: you choose.</span></li>
+                    <li><i aria-hidden="true" class="fa-solid fa-images"></i><span>Photos previewed after landing and sent the same day.</span></li>
+                </ol>
+            </div>
+        </section>
 
     <!-- Meet Rich Taylor & Sections 1 to 4 -->
     <section id="rich" class="py-32">
@@ -820,262 +812,141 @@
         </div>
     </section>
 
-    <!-- Interactive Jump Configurator / Calculator -->
-    <section id="calculator" class="py-32 relative">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto space-y-4 mb-20">
-                <span class="text-accentBlue text-sm font-bold uppercase tracking-widest bg-accentBlue/10 px-4 py-1.5 rounded-full">Build Your Skydive</span>
-                <h2 class="text-4xl sm:text-5xl font-extrabold text-white">Design your jump</h2>
-                <p class="text-lg text-gray-200">Pick your height, photo package and style to see your total. Send it to Rich and he will reply within 24 hours to agree a date. <br><span class="text-sm text-gray-300">Looking for a standard 7,000ft tandem? <a href="https://www.skydivesouthwest.com/" target="_blank" rel="noopener noreferrer" class="underline text-white font-medium">Skydive South West</a> has a great-value option.</span></p>
+    <!-- Booking wizard: one question at a time -->
+    <section id="calculator" class="wiz-section" aria-labelledby="wiz-title">
+        <div class="wiz-wrap">
+            <div class="wiz-head">
+                <p class="wiz-kicker">Build your skydive</p>
+                <h2 id="wiz-title">Design your jump</h2>
+                <p>Four quick questions. Nothing to pay now: Rich replies within 24 hours to agree a date.</p>
             </div>
 
-            <div class="glass-card rounded-3xl p-6 sm:p-12 shadow-2xl border border-accentBlue/30 grid grid-cols-1 lg:grid-cols-12 gap-10">
-                
-                <!-- Left Configuration Column -->
-                <div class="lg:col-span-7 space-y-8">
-                    
-                    <!-- Step 1: Altitude -->
-                    <div class="step-box p-6 sm:p-8 rounded-2xl shadow-md">
-                        <div class="flex items-center justify-between mb-5 pb-4 border-b border-skyLight/30">
-                            <span class="text-base font-bold text-white uppercase tracking-wider flex items-center">
-                                <span class="w-8 h-8 rounded-lg bg-accentBlue text-skyDark flex items-center justify-center font-extrabold mr-3 text-sm">01</span>
-                                Choose Your Height
-                            </span>
-                            <span class="text-sm text-gray-300">Freefall duration</span>
-                        </div>
-                        <div class="grid grid-cols-2 gap-4">
-                            <button type="button" onclick="setAltitude(10000, 275)" id="alt-10k" class="alt-btn p-5 rounded-xl border-2 text-left transition flex flex-col justify-between border-accentBlue bg-accentBlue/10">
-                                <div class="flex justify-between items-center w-full mb-3">
-                                    <span class="font-display font-bold text-xl text-white">10,000 ft</span>
-                                    <span class="w-6 h-6 rounded-full border-2 border-accentBlue flex items-center justify-center bg-accentBlue text-skyDark text-sm check-icon"><i aria-hidden="true" class="fa-solid fa-check"></i></span>
-                                </div>
-                                <span class="text-sm text-gray-200">~30 sec freefall</span>
-                                <span class="text-accentCyan font-bold text-base mt-4">£275</span>
-                            </button>
+            <div class="wiz-card">
+                <!-- progress -->
+                <ol class="wiz-progress" aria-label="Steps">
+                    <li><button type="button" data-goto="1" class="is-current"><span>1</span> Height</button></li>
+                    <li><button type="button" data-goto="2"><span>2</span> Photos</button></li>
+                    <li><button type="button" data-goto="3"><span>3</span> Style</button></li>
+                    <li><button type="button" data-goto="4"><span>4</span> Send</button></li>
+                </ol>
 
-                            <button type="button" onclick="setAltitude(15000, 300)" id="alt-15k" class="alt-btn p-5 rounded-xl border-2 text-left transition flex flex-col justify-between border-skyLight/40 bg-skyDark/40 hover:border-accentBlue/50">
-                                <div class="flex justify-between items-center w-full mb-3">
-                                    <span class="font-display font-bold text-xl text-white">15,000 ft</span>
-                                    <span class="w-6 h-6 rounded-full border-2 border-gray-500 flex items-center justify-center text-transparent text-sm check-icon"><i aria-hidden="true" class="fa-solid fa-check"></i></span>
-                                </div>
-                                <span class="text-sm text-gray-200">Up to ~60 sec freefall</span>
-                                <span class="text-accentCyan font-bold text-base mt-4">£300</span>
-                            </button>
-                        </div>
+                <!-- live summary -->
+                <div class="wiz-summary" aria-live="polite">
+                    <div class="wiz-summary-items">
+                        <span id="sum-alt">10,000ft</span>
+                        <span id="sum-media">No photos</span>
+                        <span id="sum-style">Balanced</span>
                     </div>
-
-                    <!-- Step 2: Media Package -->
-                    <div class="step-box p-6 sm:p-8 rounded-2xl shadow-md">
-                        <div class="flex items-center justify-between mb-5 pb-4 border-b border-skyLight/30">
-                            <span class="text-base font-bold text-white uppercase tracking-wider flex items-center">
-                                <span class="w-8 h-8 rounded-lg bg-accentBlue text-skyDark flex items-center justify-center font-extrabold mr-3 text-sm">02</span>
-                                Choose Photos &amp; Video
-                            </span>
-                            <span class="text-sm text-gray-300">Tap a photo to preview</span>
-                        </div>
-                        <div class="space-y-4">
-                            <!-- No Media -->
-                            <button type="button" onclick="setMedia('none', 0)" id="media-none" class="media-btn w-full p-5 rounded-xl border-2 text-left transition flex flex-col border-accentBlue bg-accentBlue/10">
-                                <div class="flex items-center justify-between w-full">
-                                    <div class="flex items-center space-x-3">
-                                        <div class="w-6 h-6 rounded-full border-2 border-accentBlue flex items-center justify-center bg-accentBlue text-skyDark text-sm check-icon"><i aria-hidden="true" class="fa-solid fa-check"></i></div>
-                                        <div>
-                                            <div class="font-bold text-white text-base">No Photos or Video</div>
-                                            <div class="text-sm text-gray-300">Stay fully in the moment</div>
-                                        </div>
-                                    </div>
-                                    <span class="font-bold text-accentCyan text-base">£0</span>
-                                </div>
-                                <div class="mt-4 pt-3 border-t border-skyLight/30 grid grid-cols-2 gap-2 text-xs">
-                                    <div class="text-green-400 font-medium"><i aria-hidden="true" class="fa-solid fa-plus mr-1"></i> Pro: 100% present in the moment.</div>
-                                    <div class="text-red-400 font-medium"><i aria-hidden="true" class="fa-solid fa-minus mr-1"></i> Con: Nothing to share afterwards.</div>
-                                </div>
-                            </button>
-
-                            <!-- Handycam Selfie (£125) -->
-                            <button type="button" onclick="setMedia('handycam', 125)" id="media-handycam" class="media-btn w-full p-5 rounded-xl border-2 text-left transition flex flex-col border-skyLight/40 bg-skyDark/40 hover:border-accentBlue/50">
-                                <div class="flex items-center justify-between w-full">
-                                    <div class="flex items-center space-x-3">
-                                        <div class="w-6 h-6 rounded-full border-2 border-gray-500 flex items-center justify-center text-transparent text-sm check-icon"><i aria-hidden="true" class="fa-solid fa-check"></i></div>
-                                        <div>
-                                            <div class="font-bold text-white text-base">Handycam Video &amp; Photos</div>
-                                            <div class="text-sm text-gray-300">Filmed from Rich&rsquo;s wrist: your reactions and the canopy ride</div>
-                                        </div>
-                                    </div>
-                                    <div class="flex items-center space-x-4">
-                                        <div onclick="event.stopPropagation(); openModal('/images/parachute.jpg', 'Handycam Selfie Angle')" class="relative group cursor-pointer" title="Click to preview photo">
-                                            <img src="/images/parachute.jpg" alt="Smiling tandem passenger in a selfie above green fields and clouds" loading="lazy" decoding="async" class="w-14 h-12 object-cover rounded-xl border border-accentBlue/50 group-hover:scale-105 transition">
-                                            <div class="absolute inset-0 bg-black/40 rounded-xl flex items-center justify-center opacity-0 group-hover:opacity-100 transition text-white text-xs">
-                                                <i aria-hidden="true" class="fa-solid fa-magnifying-glass-plus"></i>
-                                            </div>
-                                        </div>
-                                        <span class="font-bold text-gray-200 text-base">£125</span>
-                                    </div>
-                                </div>
-                                <div class="mt-4 pt-3 border-t border-skyLight/30 grid grid-cols-2 gap-2 text-xs">
-                                    <div class="text-green-400 font-medium"><i aria-hidden="true" class="fa-solid fa-plus mr-1"></i> Pro: Close-up reactions &amp; the canopy ride.</div>
-                                    <div class="text-red-400 font-medium"><i aria-hidden="true" class="fa-solid fa-minus mr-1"></i> Con: No full-body freefall shots.</div>
-                                </div>
-                            </button>
-
-                            <!-- Ultimate Package (£200) -->
-                            <button type="button" onclick="setMedia('ultimate', 200)" id="media-ultimate" class="media-btn w-full p-5 rounded-xl border-2 text-left transition flex flex-col border-skyLight/40 bg-skyDark/40 hover:border-accentBlue/50">
-                                <div class="flex items-center justify-between w-full">
-                                    <div class="flex items-center space-x-3">
-                                        <div class="w-6 h-6 rounded-full border-2 border-gray-500 flex items-center justify-center text-transparent text-sm check-icon"><i aria-hidden="true" class="fa-solid fa-check"></i></div>
-                                        <div>
-                                            <div class="font-bold text-white text-base">Ultimate Package</div>
-                                            <div class="text-sm text-gray-300">Handycam, plus a camera flyer filming you from outside</div>
-                                        </div>
-                                    </div>
-                                    <div class="flex items-center space-x-4">
-                                        <div onclick="event.stopPropagation(); openModal('/images/external.jpg', 'Ultimate Cinematic Angle')" class="relative group cursor-pointer" title="Click to preview photo">
-                                            <img src="/images/external.jpg" alt="Tandem skydive in freefall with a camera flyer filming alongside" loading="lazy" decoding="async" class="w-14 h-12 object-cover rounded-xl border border-skyGold/50 group-hover:scale-105 transition">
-                                            <div class="absolute inset-0 bg-black/40 rounded-xl flex items-center justify-center opacity-0 group-hover:opacity-100 transition text-white text-xs">
-                                                <i aria-hidden="true" class="fa-solid fa-magnifying-glass-plus"></i>
-                                            </div>
-                                        </div>
-                                        <span class="font-bold text-gray-200 text-base">£200</span>
-                                    </div>
-                                </div>
-                                <div class="mt-4 pt-3 border-t border-skyLight/30 grid grid-cols-2 gap-2 text-xs">
-                                    <div class="text-green-400 font-medium"><i aria-hidden="true" class="fa-solid fa-plus mr-1"></i> Pro: Full cinematic outside angles.</div>
-                                    <div class="text-red-400 font-medium"><i aria-hidden="true" class="fa-solid fa-minus mr-1"></i> Con: Costs more.</div>
-                                </div>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Step 3: Jump Style -->
-                    <div class="step-box p-6 sm:p-8 rounded-2xl shadow-md">
-                        <div class="flex items-center justify-between mb-5 pb-4 border-b border-skyLight/30">
-                            <span class="text-base font-bold text-white uppercase tracking-wider flex items-center">
-                                <span class="w-8 h-8 rounded-lg bg-accentBlue text-skyDark flex items-center justify-center font-extrabold mr-3 text-sm">03</span>
-                                Choose Your Style
-                            </span>
-                            <span class="text-sm text-gray-300">How you want it to feel</span>
-                        </div>
-                        <div class="space-y-4">
-                            <button type="button" onclick="setProfile('Nervous or First Time', 0)" id="profile-nervous" class="profile-btn w-full p-5 rounded-xl border-2 text-left transition flex items-center justify-between border-skyLight/40 bg-skyDark/40 hover:border-accentBlue/50">
-                                <div class="flex items-center space-x-3">
-                                    <div class="w-6 h-6 rounded-full border-2 border-gray-500 flex items-center justify-center text-transparent text-sm check-icon"><i aria-hidden="true" class="fa-solid fa-check"></i></div>
-                                    <div>
-                                        <div class="font-bold text-white text-base">Nervous or First Time</div>
-                                        <div class="text-sm text-gray-300">Extra time, a gentle pace and a calm briefing</div>
-                                    </div>
-                                </div>
-                                <span class="font-bold text-gray-200 text-sm bg-skyLight/30 px-3 py-1.5 rounded">Supportive</span>
-                            </button>
-
-                            <button type="button" onclick="setProfile('Balanced &amp; Adventurous', 0)" id="profile-balanced" class="profile-btn w-full p-5 rounded-xl border-2 text-left transition flex items-center justify-between border-accentBlue bg-accentBlue/10">
-                                <div class="flex items-center space-x-3">
-                                    <div class="w-6 h-6 rounded-full border-2 border-accentBlue flex items-center justify-center bg-accentBlue text-skyDark text-sm check-icon"><i aria-hidden="true" class="fa-solid fa-check"></i></div>
-                                    <div>
-                                        <div class="font-bold text-white text-base">Balanced &amp; Adventurous</div>
-                                        <div class="text-sm text-gray-300">Lively briefing, smooth freefall, relaxed canopy ride</div>
-                                    </div>
-                                </div>
-                                <span class="font-bold text-accentCyan text-sm bg-accentBlue/20 px-3 py-1.5 rounded">Default</span>
-                            </button>
-
-                            <button type="button" onclick="setProfile('Full-On Adrenaline', 0)" id="profile-extreme" class="profile-btn w-full p-5 rounded-xl border-2 text-left transition flex items-center justify-between border-skyLight/40 bg-skyDark/40 hover:border-accentBlue/50">
-                                <div class="flex items-center space-x-3">
-                                    <div class="w-6 h-6 rounded-full border-2 border-gray-500 flex items-center justify-center text-transparent text-sm check-icon"><i aria-hidden="true" class="fa-solid fa-check"></i></div>
-                                    <div>
-                                        <div class="font-bold text-white text-base">Full-On Adrenaline</div>
-                                        <div class="text-sm text-gray-300">Faster, sharper canopy turns and a more dynamic freefall</div>
-                                    </div>
-                                </div>
-                                <span class="font-bold text-skyGold text-sm bg-skyGold/10 px-3 py-1.5 rounded">Thrill</span>
-                            </button>
-                        </div>
-                    </div>
-
+                    <div class="wiz-total"><small>Total</small> <strong id="total-price">£275</strong></div>
                 </div>
 
-                <!-- Right Summary Column -->
-                <div class="lg:col-span-5 flex flex-col justify-between bg-skyDark/60 p-6 sm:p-8 rounded-2xl border border-skyLight/30 sticky top-28 h-fit mobile-unsticky">
-                    <div>
-                        <h3 class="text-xl font-bold text-white mb-6 pb-4 border-b border-skyLight/30 flex items-center justify-between">
-                            <span>Your Jump</span>
-                            <i aria-hidden="true" class="fa-solid fa-receipt text-accentBlue"></i>
-                        </h3>
-
-                        <div class="space-y-4 text-base mb-8">
-                            <div class="flex justify-between items-center">
-                                <span class="text-gray-300">Location</span>
-                                <span class="font-semibold text-white">Dunkeswell Airfield</span>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span id="summary-alt-text" class="text-gray-300">10,000 ft Tandem</span>
-                                <span id="summary-alt-price" class="font-semibold text-white">£275</span>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span id="summary-media-text" class="text-gray-300">No Photos or Video</span>
-                                <span id="summary-media-price" class="font-semibold text-white">£0</span>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span id="summary-profile-text" class="text-gray-300">Balanced &amp; Adventurous</span>
-                                <span id="summary-profile-price" class="font-semibold text-white">Included</span>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span class="text-gray-300">One-to-one with Rich</span>
-                                <span class="font-semibold text-accentCyan">Included</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="space-y-6">
-                        <div class="pt-4 border-t border-skyLight/30 flex justify-between items-center">
-                            <div>
-                                <span class="text-sm text-gray-300 block uppercase tracking-wider font-semibold">Total</span>
-                                <span class="text-4xl font-extrabold text-white font-display" id="total-price">£275</span>
-                            </div>
-                            <span class="text-xs text-accentCyan bg-accentBlue/10 px-3.5 py-2 rounded-lg border border-accentBlue/30">
-                                <i aria-hidden="true" class="fa-solid fa-circle-check mr-1"></i> No Deposit
-                            </span>
-                        </div>
-
-                        <!-- Web3Forms Form configured with your key -->
-<form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
-    <input type="hidden" name="access_key" value="2fe31536-9954-4ff4-aa5c-7cab5937d10f">
-    <input type="hidden" name="subject" value="New Tailored Skydive Booking Request!">
-    <input type="hidden" name="to" value="rich@tailoredskydive.com">
-    <input type="hidden" name="from_name" value="Tailored Skydive Website">
-    <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
-    
-    <!-- This tells Web3Forms where to redirect upon successful submission -->
-    <input type="hidden" name="redirect" value="https://tailoredskydive.com/thank-you.html">
-    
-    <input type="hidden" id="form-package-details" name="package_details" value="Tailored Skydive | 10,000 ft Tandem | No Photos or Video | Style: Balanced &amp; Adventurous | Total: £275">
-
-    <input type="text" id="book-name" name="name" placeholder="Your Full Name" aria-label="Your full name" autocomplete="name" required class="w-full bg-skyMid border border-skyLight/40 rounded-xl px-4 py-3 text-base text-white focus:outline-none focus:border-accentBlue">
-    <input type="email" id="book-email" name="email" placeholder="Your Email Address" aria-label="Your email address" autocomplete="email" required class="w-full bg-skyMid border border-skyLight/40 rounded-xl px-4 py-3 text-base text-white focus:outline-none focus:border-accentBlue">
-    <input type="tel" id="book-phone" name="phone" placeholder="Phone Number" aria-label="Your phone number" autocomplete="tel" required class="w-full bg-skyMid border border-skyLight/40 rounded-xl px-4 py-3 text-base text-white focus:outline-none focus:border-accentBlue">
-    
-    <button type="submit" class="w-full bg-accentBlue hover:bg-accentCyan text-skyDark font-bold py-4 rounded-xl transition shadow-lg shadow-accentBlue/20 text-center flex items-center justify-center space-x-2 text-base">
-        <i aria-hidden="true" class="fa-solid fa-envelope text-lg"></i>
-        <span>Send to Rich by Email</span>
-    </button>
-    <p class="text-xs text-gray-300 text-center">Your name, email and phone go to Rich by email through Web3Forms, only to arrange your jump. See the <a href="/privacy/" class="underline text-accentCyan hover:text-white">privacy notice</a>.</p>
-</form>
-
-                        <!-- Send via WhatsApp Button (+44 7817 976703) -->
-                        <div class="relative flex py-2 items-center">
-                            <div class="flex-grow border-t border-skyLight/30"></div>
-                            <span class="flex-shrink mx-4 text-gray-300 text-xs uppercase tracking-widest font-bold">or</span>
-                            <div class="flex-grow border-t border-skyLight/30"></div>
-                        </div>
-
-                        <button type="button" onclick="sendViaWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 rounded-xl transition shadow-lg shadow-emerald-600/20 text-center flex items-center justify-center space-x-2 text-base">
-                            <i aria-hidden="true" class="fa-brands fa-whatsapp text-xl"></i>
-                            <span>Send to Rich by WhatsApp</span>
+                <!-- Step 1 -->
+                <div class="wiz-step" data-step="1">
+                    <h3 class="wiz-q" tabindex="-1">How high do you want to go?</h3>
+                    <div class="wiz-options wiz-2">
+                        <button type="button" class="wiz-opt" data-group="alt" data-value="10000" data-price="275">
+                            <span class="opt-big">10,000ft</span>
+                            <span class="opt-sub">About 30 seconds of freefall</span>
+                            <span class="opt-price">£275</span>
                         </button>
-
-                        <p class="text-xs text-gray-300 text-center">No deposit, and nothing to pay until Rich confirms your date. He&rsquo;ll reply within 24 hours.</p>
+                        <button type="button" class="wiz-opt opt-hot" data-group="alt" data-value="15000" data-price="300">
+                            <span class="opt-flag">Longest freefall</span>
+                            <span class="opt-big">15,000ft</span>
+                            <span class="opt-sub">Up to about 60 seconds of freefall</span>
+                            <span class="opt-price">£300 <em>+£25</em></span>
+                        </button>
                     </div>
+                    <p class="wiz-aside">Looking for a standard 7,000ft tandem? <a href="https://www.skydivesouthwest.com/" target="_blank" rel="noopener noreferrer">Skydive South West</a> has a great-value option.</p>
                 </div>
 
+                <!-- Step 2 -->
+                <div class="wiz-step" data-step="2" hidden>
+                    <h3 class="wiz-q" tabindex="-1">Do you want photos and video?</h3>
+                    <div class="wiz-options wiz-3">
+                        <button type="button" class="wiz-opt" data-group="media" data-value="none" data-price="0">
+                            <span class="opt-art opt-art-none"><i aria-hidden="true" class="fa-solid fa-eye"></i></span>
+                            <span class="opt-big">No photos</span>
+                            <span class="opt-sub">Stay fully in the moment. Nothing to share afterwards.</span>
+                            <span class="opt-price">£0</span>
+                        </button>
+                        <button type="button" class="wiz-opt" data-group="media" data-value="handycam" data-price="125">
+                            <span class="opt-art"><img src="/images/parachute.jpg" alt="" loading="lazy" decoding="async"></span>
+                            <span class="opt-big">Handycam video &amp; photos</span>
+                            <span class="opt-sub">Filmed from Rich&rsquo;s wrist: your reactions and the canopy ride.</span>
+                            <span class="opt-price">£125</span>
+                        </button>
+                        <button type="button" class="wiz-opt opt-hot" data-group="media" data-value="ultimate" data-price="200">
+                            <span class="opt-flag">Every angle</span>
+                            <span class="opt-art"><img src="/images/external.jpg" alt="" loading="lazy" decoding="async"></span>
+                            <span class="opt-big">Ultimate package</span>
+                            <span class="opt-sub">Handycam, plus a camera flyer filming you from outside.</span>
+                            <span class="opt-price">£200</span>
+                        </button>
+                    </div>
+                    <p class="wiz-aside">Photos are previewed with you after landing, and the full package is sent the same day.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="wiz-step" data-step="3" hidden>
+                    <h3 class="wiz-q" tabindex="-1">How do you want it to feel?</h3>
+                    <div class="wiz-options wiz-3">
+                        <button type="button" class="wiz-opt" data-group="style" data-value="Nervous or First Time" data-short="Nervous or first time">
+                            <span class="opt-icon"><i aria-hidden="true" class="fa-solid fa-heart-pulse"></i></span>
+                            <span class="opt-big">Nervous or first time</span>
+                            <span class="opt-sub">Extra time, a gentle pace and a calm briefing.</span>
+                        </button>
+                        <button type="button" class="wiz-opt" data-group="style" data-value="Balanced &amp; Adventurous" data-short="Balanced">
+                            <span class="opt-flag">Most people</span>
+                            <span class="opt-icon"><i aria-hidden="true" class="fa-solid fa-compass"></i></span>
+                            <span class="opt-big">Balanced and adventurous</span>
+                            <span class="opt-sub">Lively briefing, smooth freefall, relaxed canopy ride.</span>
+                        </button>
+                        <button type="button" class="wiz-opt opt-hot" data-group="style" data-value="Full-On Adrenaline" data-short="Full-on adrenaline">
+                            <span class="opt-icon"><i aria-hidden="true" class="fa-solid fa-fire"></i></span>
+                            <span class="opt-big">Full-on adrenaline</span>
+                            <span class="opt-sub">Faster, sharper canopy turns and a more dynamic freefall.</span>
+                        </button>
+                    </div>
+                    <p class="wiz-aside">Every style is included in the price, and you can change your mind on the day.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="wiz-step" data-step="4" hidden>
+                    <h3 class="wiz-q" tabindex="-1">Where should Rich reply?</h3>
+                    <form action="https://api.web3forms.com/submit" method="POST" class="wiz-form" id="wiz-form">
+                        <input type="hidden" name="access_key" value="2fe31536-9954-4ff4-aa5c-7cab5937d10f">
+                        <input type="hidden" name="subject" value="New Tailored Skydive Booking Request!">
+                        <input type="hidden" name="to" value="rich@tailoredskydive.com">
+                        <input type="hidden" name="from_name" value="Tailored Skydive Website">
+                        <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
+                        <input type="hidden" name="redirect" value="https://tailoredskydive.com/thank-you.html">
+                        <input type="hidden" id="form-package-details" name="package_details" value="Tailored Skydive | 10,000 ft Tandem | No Photos or Video | Style: Balanced &amp; Adventurous | Total: £275">
+
+                        <div class="wiz-fields">
+                            <label>Your name<input type="text" id="book-name" name="name" autocomplete="name" required></label>
+                            <label>Email<input type="email" id="book-email" name="email" autocomplete="email" required></label>
+                            <label>Phone<input type="tel" id="book-phone" name="phone" autocomplete="tel" required></label>
+                            <label><span>When would you like to jump? <span class="opt-tag">Optional</span></span><input type="text" id="book-dates" name="preferred_dates" placeholder="e.g. a Saturday in June, or 14 March"></label>
+                            <label class="wiz-wide"><span>Anything Rich should know? <span class="opt-tag">Optional</span></span><textarea id="book-notes" name="notes" rows="2" placeholder="Nerves, a birthday, or if you&rsquo;re close to 95kg (about 15 stone)"></textarea></label>
+                        </div>
+
+                        <div class="wiz-send">
+                            <button type="submit" class="wiz-submit"><i aria-hidden="true" class="fa-solid fa-paper-plane"></i> Send to Rich</button>
+                            <button type="button" class="wiz-wa" onclick="sendViaWhatsApp()"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Or send by WhatsApp</button>
+                        </div>
+                        <ul class="wiz-promise">
+                            <li><i aria-hidden="true" class="fa-solid fa-circle-check"></i> No deposit. Nothing to pay until Rich confirms your date.</li>
+                            <li><i aria-hidden="true" class="fa-solid fa-circle-check"></i> Full refund with at least 72 hours&rsquo; notice.</li>
+                            <li><i aria-hidden="true" class="fa-solid fa-circle-check"></i> Rich replies within 24 hours.</li>
+                        </ul>
+                        <p class="wiz-privacy">Your details go to Rich by email through Web3Forms, only to arrange your jump. See the <a href="/privacy/">privacy notice</a>.</p>
+                    </form>
+                </div>
+
+                <div class="wiz-nav">
+                    <button type="button" class="wiz-back" id="wiz-back" hidden><i aria-hidden="true" class="fa-solid fa-arrow-left"></i> Back</button>
+                    <button type="button" class="wiz-next" id="wiz-next">Next <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></button>
+                </div>
             </div>
         </div>
     </section>
@@ -1454,118 +1325,99 @@
             if(e.target.id === 'photoModal') closeModal();
         });
 
+        /* Booking wizard state. Same global names as before so other scripts keep working. */
         let currentAltitudePrice = 275;
         let currentAltitudeName = "10,000 ft Tandem";
         let currentMediaPrice = 0;
         let currentMediaName = "No Photos or Video";
         let currentProfilePrice = 0;
         let currentProfileName = "Balanced & Adventurous";
+        let wizStep = 1;
 
+        const MEDIA_NAMES = { none: "No Photos or Video", handycam: "Handycam Video & Photos", ultimate: "Ultimate Package" };
+        const MEDIA_SHORT = { none: "No photos", handycam: "Handycam", ultimate: "Ultimate package" };
+
+        function markChoice(group, value) {
+            document.querySelectorAll('.wiz-opt[data-group="' + group + '"]').forEach(function (b) {
+                b.setAttribute('aria-pressed', String(b.dataset.value === String(value)));
+            });
+        }
         function setAltitude(alt, price) {
-            currentAltitudePrice = price;
-            currentAltitudeName = alt.toLocaleString() + " ft Tandem";
-
-            const btn10k = document.getElementById('alt-10k');
-            const btn15k = document.getElementById('alt-15k');
-
-            if(alt === 10000) {
-                btn10k.className = "alt-btn p-5 rounded-xl border-2 text-left transition flex flex-col justify-between border-accentBlue bg-accentBlue/10";
-                btn10k.querySelector('.check-icon').className = "w-6 h-6 rounded-full border-2 border-accentBlue flex items-center justify-center bg-accentBlue text-skyDark text-sm check-icon";
-                btn10k.querySelector('.check-icon').innerHTML = '<i aria-hidden="true" class="fa-solid fa-check"></i>';
-
-                btn15k.className = "alt-btn p-5 rounded-xl border-2 text-left transition flex flex-col justify-between border-skyLight/40 bg-skyDark/40 hover:border-accentBlue/50";
-                btn15k.querySelector('.check-icon').className = "w-6 h-6 rounded-full border-2 border-gray-500 flex items-center justify-center text-transparent text-sm check-icon";
-                btn15k.querySelector('.check-icon').innerHTML = '<i aria-hidden="true" class="fa-solid fa-check"></i>';
-            } else {
-                btn15k.className = "alt-btn p-5 rounded-xl border-2 text-left transition flex flex-col justify-between border-accentBlue bg-accentBlue/10";
-                btn15k.querySelector('.check-icon').className = "w-6 h-6 rounded-full border-2 border-accentBlue flex items-center justify-center bg-accentBlue text-skyDark text-sm check-icon";
-                btn15k.querySelector('.check-icon').innerHTML = '<i aria-hidden="true" class="fa-solid fa-check"></i>';
-
-                btn10k.className = "alt-btn p-5 rounded-xl border-2 text-left transition flex flex-col justify-between border-skyLight/40 bg-skyDark/40 hover:border-accentBlue/50";
-                btn10k.querySelector('.check-icon').className = "w-6 h-6 rounded-full border-2 border-gray-500 flex items-center justify-center text-transparent text-sm check-icon";
-                btn10k.querySelector('.check-icon').innerHTML = '<i aria-hidden="true" class="fa-solid fa-check"></i>';
-            }
-
+            currentAltitudePrice = Number(price);
+            currentAltitudeName = Number(alt).toLocaleString('en-GB') + " ft Tandem";
+            markChoice('alt', alt);
+            document.getElementById('sum-alt').textContent = Number(alt).toLocaleString('en-GB') + 'ft';
             updateSummary();
         }
-
         function setMedia(type, price) {
-            currentMediaPrice = price;
-            
-            const btnNone = document.getElementById('media-none');
-            const btnHandycam = document.getElementById('media-handycam');
-            const btnUltimate = document.getElementById('media-ultimate');
-
-            [btnNone, btnHandycam, btnUltimate].forEach(btn => {
-                btn.className = "media-btn w-full p-5 rounded-xl border-2 text-left transition flex flex-col border-skyLight/40 bg-skyDark/40 hover:border-accentBlue/50";
-                btn.querySelector('.check-icon').className = "w-6 h-6 rounded-full border-2 border-gray-500 flex items-center justify-center text-transparent text-sm check-icon";
-            });
-
-            let activeBtn;
-            if(type === 'none') {
-                activeBtn = btnNone;
-                currentMediaName = "No Photos or Video";
-            } else if(type === 'handycam') {
-                activeBtn = btnHandycam;
-                currentMediaName = "Handycam Video & Photos";
-            } else {
-                activeBtn = btnUltimate;
-                currentMediaName = "Ultimate Package";
-            }
-
-            activeBtn.className = "media-btn w-full p-5 rounded-xl border-2 text-left transition flex flex-col border-accentBlue bg-accentBlue/10";
-            activeBtn.querySelector('.check-icon').className = "w-6 h-6 rounded-full border-2 border-accentBlue flex items-center justify-center bg-accentBlue text-skyDark text-sm check-icon";
-
+            currentMediaPrice = Number(price);
+            currentMediaName = MEDIA_NAMES[type];
+            markChoice('media', type);
+            document.getElementById('sum-media').textContent = MEDIA_SHORT[type];
             updateSummary();
         }
-
         function setProfile(profileName, price) {
-            currentProfilePrice = price;
+            currentProfilePrice = Number(price) || 0;
             currentProfileName = profileName;
-
-            const btnNervous = document.getElementById('profile-nervous');
-            const btnBalanced = document.getElementById('profile-balanced');
-            const btnExtreme = document.getElementById('profile-extreme');
-
-            [btnNervous, btnBalanced, btnExtreme].forEach(btn => {
-                btn.className = "profile-btn w-full p-5 rounded-xl border-2 text-left transition flex items-center justify-between border-skyLight/40 bg-skyDark/40 hover:border-accentBlue/50";
-                btn.querySelector('.check-icon').className = "w-6 h-6 rounded-full border-2 border-gray-500 flex items-center justify-center text-transparent text-sm check-icon";
-            });
-
-            let activeBtn;
-            if(profileName.includes('Nervous')) activeBtn = btnNervous;
-            else if(profileName.includes('Balanced')) activeBtn = btnBalanced;
-            else activeBtn = btnExtreme;
-
-            activeBtn.className = "profile-btn w-full p-5 rounded-xl border-2 text-left transition flex items-center justify-between border-accentBlue bg-accentBlue/10";
-            activeBtn.querySelector('.check-icon').className = "w-6 h-6 rounded-full border-2 border-accentBlue flex items-center justify-center bg-accentBlue text-skyDark text-sm check-icon";
-
+            markChoice('style', profileName);
+            const btn = document.querySelector('.wiz-opt[data-group="style"][data-value="' + profileName + '"]');
+            document.getElementById('sum-style').textContent = btn ? btn.dataset.short : profileName;
             updateSummary();
         }
-
         function updateSummary() {
-            document.getElementById('summary-alt-text').innerText = currentAltitudeName;
-            document.getElementById('summary-alt-price').innerText = '£' + currentAltitudePrice;
-
-            document.getElementById('summary-media-text').innerText = currentMediaName;
-            document.getElementById('summary-media-price').innerText = '£' + currentMediaPrice;
-
-            document.getElementById('summary-profile-text').innerText = currentProfileName;
-            document.getElementById('summary-profile-price').innerText = 'Included';
-
             const total = currentAltitudePrice + currentMediaPrice + currentProfilePrice;
-            document.getElementById('total-price').innerText = '£' + total;
-
-            const summaryString = `Tailored Skydive | ${currentAltitudeName} | ${currentMediaName} | Style: ${currentProfileName} | Total: £${total}`;
-            document.getElementById('form-package-details').value = summaryString;
+            const t = document.getElementById('total-price');
+            t.textContent = '£' + total;
+            t.classList.remove('bump'); void t.offsetWidth; t.classList.add('bump');
+            document.getElementById('form-package-details').value =
+                `Tailored Skydive | ${currentAltitudeName} | ${currentMediaName} | Style: ${currentProfileName} | Total: £${total}`;
         }
+        function goToStep(n, focus) {
+            wizStep = Math.max(1, Math.min(4, n));
+            document.querySelectorAll('.wiz-step').forEach(function (s) { s.hidden = Number(s.dataset.step) !== wizStep; });
+            document.querySelectorAll('.wiz-progress button').forEach(function (b) {
+                const k = Number(b.dataset.goto);
+                b.classList.toggle('is-current', k === wizStep);
+                b.classList.toggle('is-done', k < wizStep);
+                if (k === wizStep) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
+            });
+            document.getElementById('wiz-back').hidden = wizStep === 1;
+            document.getElementById('wiz-next').hidden = wizStep === 4;
+            if (focus) {
+                const q = document.querySelector('.wiz-step[data-step="' + wizStep + '"] .wiz-q');
+                if (q) q.focus({ preventScroll: true });
+            }
+            if (typeof gtag === 'function') gtag('event', 'wizard_step', { step: wizStep });
+        }
+
+        document.querySelectorAll('.wiz-opt').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                const g = btn.dataset.group;
+                if (g === 'alt') setAltitude(btn.dataset.value, btn.dataset.price);
+                else if (g === 'media') setMedia(btn.dataset.value, btn.dataset.price);
+                else setProfile(btn.dataset.value, 0);
+                const stepNow = Number(btn.closest('.wiz-step').dataset.step);
+                setTimeout(function () { if (wizStep === stepNow) goToStep(stepNow + 1, true); }, 320);
+            });
+        });
+        document.querySelectorAll('.wiz-progress button').forEach(function (b) {
+            b.addEventListener('click', function () { goToStep(Number(b.dataset.goto), true); });
+        });
+        document.getElementById('wiz-next').addEventListener('click', function () { goToStep(wizStep + 1, true); });
+        document.getElementById('wiz-back').addEventListener('click', function () { goToStep(wizStep - 1, true); });
+
+        markChoice('alt', 10000); markChoice('media', 'none'); markChoice('style', 'Balanced & Adventurous');
+        goToStep(1, false);
+
+        function wizStepIsOne() { return wizStep === 1; }
 
         function sendViaWhatsApp() {
             const name = document.getElementById('book-name').value.trim() || "[Name not provided]";
             const phone = document.getElementById('book-phone').value.trim() || "[Phone not provided]";
+            const dates = document.getElementById('book-dates').value.trim();
+            const notes = document.getElementById('book-notes').value.trim();
             const total = currentAltitudePrice + currentMediaPrice + currentProfilePrice;
-
-            const message = [
+            const lines = [
                 "Hi Rich! I'd like to book a one-to-one tandem skydive with you at Dunkeswell:",
                 "",
                 "*Name:* " + name,
@@ -1573,16 +1425,17 @@
                 "*Altitude:* " + currentAltitudeName,
                 "*Media:* " + currentMediaName,
                 "*Style:* " + currentProfileName,
-                "*Total:* £" + total,
-                "",
-                "Please let me know your availability!"
-            ].join("\n");
-
-            const whatsappNumber = "447817976703";
-            window.open("https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+                "*Total:* £" + total
+            ];
+            if (dates) lines.push("*Preferred dates:* " + dates);
+            if (notes) lines.push("*Notes:* " + notes);
+            lines.push("", "Please let me know your availability!");
+            window.open("https://wa.me/447817976703?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
         }
     </script>
 
+
+    <script src="/js/redesign.js" defer></script>
 
     <!-- Cloudflare Web Analytics -->
     <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f58d2b5c5be74a9aa7140720b73d1907"}'></script>
