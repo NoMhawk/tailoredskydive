@@ -71,7 +71,7 @@ These appear on several pages and in the JSON-LD on each. Search the whole repo 
 
 ## 8. Legal and housekeeping
 
-- The Google Ads tag (`AW-18537124376`) loads on every page without a cookie banner. Add a consent banner or remove the tag before running ads. Cloudflare Web Analytics needs no banner.
+- The Google Ads tag (`AW-18537124376`) only loads after a visitor accepts the cookie banner (`js/consent.js`, Consent Mode v2). To record conversions, uncomment the line in `thank-you.html` and add your conversion label; it only fires for visitors who accepted. Cloudflare Web Analytics needs no banner.
 - Don't claim the best, the cheapest or the safest unless you can prove it.
 - Stay honest about the setup with Skydive South West on every page.
 - Google Ads conversion: paste your conversion label into `thank-you.html` (currently commented out).

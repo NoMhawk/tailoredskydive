@@ -1,0 +1,141 @@
+/* Tailored Skydive: cookie consent for the Google Ads tag.
+   UK GDPR / PECR: the Ads tag sets non-essential cookies, so it must not load until the visitor says yes.
+   - No choice yet: the banner shows and nothing loads from Google Ads.
+   - "Accept": gtag.js loads (Consent Mode v2 set to granted) on this and every later page.
+   - "Reject": nothing loads. Rejecting is one click, same as accepting.
+   - Any element with [data-cookie-settings] reopens the banner so people can change their mind.
+   The choice is kept in localStorage (strictly necessary, so it needs no consent) and asked again after 12 months.
+   Cloudflare Web Analytics sets no cookies and is not affected. */
+(function () {
+    'use strict';
+
+    var ADS_ID = 'AW-18537124376';
+    var KEY = 'ts-cookie-consent';
+    var MAX_AGE = 365 * 24 * 60 * 60 * 1000;
+
+    // gtag stub: calls made before (or without) consent queue in dataLayer and are only sent if the tag loads.
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied'
+    });
+
+    function readChoice() {
+        try {
+            var saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+            if (saved && (saved.v === 'granted' || saved.v === 'denied') && Date.now() - saved.t < MAX_AGE) return saved.v;
+        } catch (e) { /* storage blocked or corrupt: ask again */ }
+        return null;
+    }
+
+    function saveChoice(v) {
+        try { localStorage.setItem(KEY, JSON.stringify({ v: v, t: Date.now() })); } catch (e) { /* private mode: choice lasts this page only */ }
+    }
+
+    var loaded = false;
+    function loadAds() {
+        if (loaded) return;
+        loaded = true;
+        gtag('consent', 'update', {
+            ad_storage: 'granted',
+            ad_user_data: 'granted',
+            ad_personalization: 'granted',
+            analytics_storage: 'granted'
+        });
+        gtag('js', new Date());
+        gtag('config', ADS_ID);
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ADS_ID;
+        document.head.appendChild(s);
+    }
+
+    // When someone withdraws consent, clear the Google Ads cookies set on this domain.
+    function clearAdsCookies() {
+        var host = location.hostname.replace(/^www\./, '');
+        document.cookie.split(';').forEach(function (c) {
+            var name = c.split('=')[0].trim();
+            if (!/^(_gcl_|_ga|_gid|_gat)/.test(name)) return;
+            ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+                document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+            });
+        });
+    }
+
+    var choice = readChoice();
+    if (choice === 'granted') loadAds();
+
+    var CSS = '' +
+        '.ts-consent{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:100;width:calc(100% - 2rem);max-width:44rem;' +
+        'background:rgba(11,19,43,.97);border:1px solid rgba(0,180,216,.35);border-radius:1rem;box-shadow:0 20px 40px rgba(0,0,0,.45);' +
+        'padding:1.1rem 1.25rem;color:#E5E7EB;font:400 .95rem/1.5 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.25rem}' +
+        '.ts-consent[hidden]{display:none}' +
+        '.ts-consent p{margin:0;flex:1 1 20rem}' +
+        '.ts-consent strong{display:block;font-family:Outfit,Inter,sans-serif;font-weight:700;color:#fff;font-size:1.05rem;margin-bottom:.15rem}' +
+        '.ts-consent a{color:#90E0EF;text-decoration:underline}' +
+        '.ts-consent a:hover{color:#fff}' +
+        '.ts-consent-actions{display:flex;gap:.6rem;flex:1 0 auto;justify-content:flex-end}' +
+        '.ts-consent button{font:700 .95rem/1 Inter,system-ui,sans-serif;padding:.75rem 1.2rem;border-radius:.75rem;cursor:pointer;flex:1 0 auto;' +
+        'border:2px solid #00B4D8;background:#00B4D8;color:#0B132B;transition:background .15s,color .15s,border-color .15s}' +
+        '.ts-consent button:hover{background:#90E0EF;border-color:#90E0EF}' +
+        '.ts-consent button:focus-visible{outline:3px solid #fff;outline-offset:2px}' +
+        '@media (max-width:480px){.ts-consent{bottom:.5rem;width:calc(100% - 1rem);padding:1rem}}';
+
+    function buildBanner() {
+        var style = document.createElement('style');
+        style.textContent = CSS;
+        document.head.appendChild(style);
+
+        var box = document.createElement('div');
+        box.className = 'ts-consent';
+        box.setAttribute('role', 'region');
+        box.setAttribute('aria-label', 'Cookie choice');
+        box.hidden = true;
+        box.innerHTML =
+            '<p><strong>Can I use advertising cookies?</strong>' +
+            'They let Google Ads tell me whether my adverts lead to bookings. Nothing loads unless you say yes. ' +
+            '<a href="/privacy/#cookies">How I use cookies</a></p>' +
+            '<div class="ts-consent-actions">' +
+            '<button type="button" data-consent="denied">Reject</button>' +
+            '<button type="button" data-consent="granted">Accept</button>' +
+            '</div>';
+        document.body.appendChild(box);
+
+        box.addEventListener('click', function (e) {
+            var btn = e.target.closest('[data-consent]');
+            if (!btn) return;
+            var v = btn.getAttribute('data-consent');
+            var previous = choice;
+            choice = v;
+            saveChoice(v);
+            box.hidden = true;
+            if (v === 'granted') {
+                loadAds();
+            } else {
+                clearAdsCookies();
+                // The tag can't be unloaded from a page it already runs on, so start afresh without it.
+                if (previous === 'granted' || loaded) location.reload();
+            }
+        });
+        return box;
+    }
+
+    function init() {
+        var box = buildBanner();
+        if (!choice) box.hidden = false;
+        document.addEventListener('click', function (e) {
+            var opener = e.target.closest('[data-cookie-settings]');
+            if (!opener) return;
+            e.preventDefault();
+            box.hidden = false;
+            var focus = box.querySelector('[data-consent="' + (choice === 'granted' ? 'granted' : 'denied') + '"]');
+            if (focus) focus.focus();
+        });
+    }
+
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
+})();
