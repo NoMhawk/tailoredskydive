@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tailoredskydive.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image><image:loc>https://tailoredskydive.com/images/tandem-skydive-devon.jpg</image:loc></image:image>
     <image:image><image:loc>https://tailoredskydive.com/images/self.jpg</image:loc></image:image>
     <image:image><image:loc>https://tailoredskydive.com/images/view1.jpg</image:loc></image:image>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://tailoredskydive.com/skydive-somerset/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image><image:loc>https://tailoredskydive.com/images/skydive-somerset-canopy.jpg</image:loc></image:image>
       <image:image><image:loc>https://tailoredskydive.com/images/tandem-skydive-countryside-freefall.jpg</image:loc></image:image>
   </url>
@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://tailoredskydive.com/dunkeswell-skydiving/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image><image:loc>https://tailoredskydive.com/images/dunkeswell-skydiving-view.jpg</image:loc></image:image>
       <image:image><image:loc>https://tailoredskydive.com/images/dunkeswell-skydive-aircraft-thumbs-up.jpg</image:loc></image:image>
   </url>
@@ -67,5 +67,11 @@
     <lastmod>2026-12-04</lastmod>
     <image:image><image:loc>https://tailoredskydive.com/images/tandem-skydive-door-exit.jpg</image:loc></image:image>
       <image:image><image:loc>https://tailoredskydive.com/images/dunkeswell-skydiving-view.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tailoredskydive.com/skydive-honiton/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://tailoredskydive.com/images/skydive-honiton-airfield-view.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tailoredskydive.com/images/skydive-honiton-freefall-selfie.jpg</image:loc></image:image>
   </url>
 </urlset>
