@@ -57,7 +57,7 @@
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
 
     <!-- Google Ads tag: loads only after cookie consent (see /js/consent.js) -->
-    <script src="/js/consent.js?v=20261204"></script>
+    <script src="/js/consent.js?v=20261212"></script>
 
     <!-- Structured data -->
     <script type="application/ld+json">
@@ -1423,6 +1423,7 @@
             if (dates) lines.push("*Preferred dates:* " + dates);
             if (notes) lines.push("*Notes:* " + notes);
             lines.push("", "Please let me know your availability!");
+            if (typeof window.tsTrackWhatsApp === 'function') window.tsTrackWhatsApp();
             window.open("https://wa.me/447817976703?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
         }
     </script>

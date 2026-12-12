@@ -5,7 +5,8 @@
    - "Reject": nothing loads. Rejecting is one click, same as accepting.
    - Any element with [data-cookie-settings] reopens the banner so people can change their mind.
    The choice is kept in localStorage (strictly necessary, so it needs no consent) and asked again after 12 months.
-   Cloudflare Web Analytics sets no cookies and is not affected. */
+   Cloudflare Web Analytics sets no cookies and is not affected.
+   Taps on WhatsApp links are also reported to Google Ads as a conversion (only once the tag has loaded). */
 (function () {
     'use strict';
 
@@ -135,6 +136,17 @@
             if (focus) focus.focus();
         });
     }
+
+    // Count a tap on any WhatsApp link as a Google Ads "WhatsApp click" conversion.
+    // Without consent the tag never loads, so the event just sits in dataLayer and goes nowhere.
+    var WHATSAPP_SEND_TO = ADS_ID + '/4LNmCJq04sodEJikmIdF';
+    window.tsTrackWhatsApp = function () {
+        gtag('event', 'conversion', { send_to: WHATSAPP_SEND_TO, transport_type: 'beacon' });
+    };
+    document.addEventListener('click', function (e) {
+        var link = e.target.closest && e.target.closest('a[href*="wa.me/"], a[href*="api.whatsapp.com/"]');
+        if (link) window.tsTrackWhatsApp();
+    }, true);
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
     else init();
