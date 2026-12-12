@@ -304,7 +304,7 @@
 .wiz-fields { display: grid; gap: 1rem; }
 @media (min-width: 640px) { .wiz-fields { grid-template-columns: 1fr 1fr; } .wiz-wide { grid-column: 1 / -1; } }
 .wiz-fields label { display: grid; gap: .4rem; font-size: .9rem; font-weight: 600; color: #E2E8F0; }
-.wiz-fields input, .wiz-fields textarea {
+.wiz-fields input, .wiz-fields textarea, .wiz-fields select {
     width: 100%;
     background: rgba(11,19,43,.8);
     border: 1.5px solid rgba(58,80,107,.9);
@@ -313,7 +313,9 @@
     font-size: 1rem; font-weight: 400; color: #fff;
 }
 .wiz-fields input::placeholder, .wiz-fields textarea::placeholder { color: #6B7A90; }
-.wiz-fields input:focus, .wiz-fields textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0,180,216,.2); }
+.wiz-fields input:focus, .wiz-fields textarea:focus, .wiz-fields select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0,180,216,.2); }
+.wiz-fields select { appearance: none; cursor: pointer; padding-right: 2.5rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2390E0EF' stroke-width='2' fill='none'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; }
+.wiz-fields select option { background: #0B132B; color: #fff; }
 .opt-tag { font-weight: 500; color: #94A3B8; font-size: .78rem; margin-left: .3rem; }
 
 .wiz-send { display: grid; gap: .75rem; margin-top: 1.5rem; }

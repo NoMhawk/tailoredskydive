@@ -52,7 +52,7 @@
     <link rel="preload" as="image" href="/images/view1.jpg" fetchpriority="high">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css">
-    <link rel="stylesheet" href="/css/redesign.css?v=20261204b">
+    <link rel="stylesheet" href="/css/redesign.css?v=20261212">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" referrerpolicy="no-referrer">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
 
@@ -918,6 +918,17 @@
                             <label>Email<input type="email" id="book-email" name="email" autocomplete="email" required></label>
                             <label>Phone<input type="tel" id="book-phone" name="phone" autocomplete="tel" required></label>
                             <label><span>When would you like to jump? <span class="opt-tag">Optional</span></span><input type="text" id="book-dates" name="preferred_dates" placeholder="e.g. a Saturday in June, or 14 March"></label>
+                            <label class="wiz-wide"><span>How did you find me? <span class="opt-tag">Optional</span></span><select id="book-found" name="found_via">
+                                <option value="">Choose one</option>
+                                <option>Google search</option>
+                                <option>Instagram</option>
+                                <option>Facebook</option>
+                                <option>TikTok</option>
+                                <option>YouTube</option>
+                                <option>A friend or family member</option>
+                                <option>At Dunkeswell airfield</option>
+                                <option>Somewhere else</option>
+                            </select></label>
                             <label class="wiz-wide"><span>Anything I should know? <span class="opt-tag">Optional</span></span><textarea id="book-notes" name="notes" rows="2" placeholder="Nerves, a birthday, or if you&rsquo;re close to 95kg (about 15 stone)"></textarea></label>
                         </div>
 
@@ -1409,6 +1420,7 @@
             const phone = document.getElementById('book-phone').value.trim() || "[Phone not provided]";
             const dates = document.getElementById('book-dates').value.trim();
             const notes = document.getElementById('book-notes').value.trim();
+            const found = document.getElementById('book-found').value;
             const total = currentAltitudePrice + currentMediaPrice + currentProfilePrice;
             const lines = [
                 "Hi Rich! I'd like to book a one-to-one tandem skydive with you at Dunkeswell:",
@@ -1422,6 +1434,7 @@
             ];
             if (dates) lines.push("*Preferred dates:* " + dates);
             if (notes) lines.push("*Notes:* " + notes);
+            if (found) lines.push("*Found you via:* " + found);
             lines.push("", "Please let me know your availability!");
             if (typeof window.tsTrackWhatsApp === 'function') window.tsTrackWhatsApp();
             window.open("https://wa.me/447817976703?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
