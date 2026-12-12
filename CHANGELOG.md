@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-12 · 5b9a9d8
+
+**Files:** `best-skydive-devon/index.html`, `dunkeswell-skydiving/index.html`, `highest-skydive-uk/index.html`, `index.html`, `js/consent.js`, `nervous-first-time-skydive/index.html`, `privacy/index.html`, `skydive-devon/index.html`, `skydive-honiton/index.html`, `skydive-salisbury/index.html`, `skydive-somerset/index.html`, `skydive-south-west/index.html`, `skydiving-for-the-first-time/index.html`, `thank-you.html`
+
+**Why:** While checking the GA4 change on the live site, choosing Reject after Accept left the Google Analytics session cookie (`_ga_98LZ3W7P7N`) behind, because the tag rewrote it in the moment before the page reloaded. Reject now tells the tag to stop using cookies before clearing them, and any page load without consent clears leftover Google cookies. Bumped the `consent.js?v=` cache version on every page.
+
 ## 2026-12-12 · e73ae6d
 
 **Files:** `best-skydive-devon/index.html`, `dunkeswell-skydiving/index.html`, `highest-skydive-uk/index.html`, `index.html`, `js/consent.js`, `nervous-first-time-skydive/index.html`, `privacy/index.html`, `skydive-devon/index.html`, `skydive-honiton/index.html`, `skydive-salisbury/index.html`, `skydive-somerset/index.html`, `skydive-south-west/index.html`, `skydiving-for-the-first-time/index.html`, `thank-you.html`
