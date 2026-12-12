@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-12 · 7ee30b9
+
+**Files:** `index.html`, `css/redesign.css`
+
+**Why:** To learn where enquiries come from, including word of mouth and people who decline cookies, which no tracking can see. Added an optional "How did you find me?" dropdown to the last step of the booking form (Google search, Instagram, Facebook, TikTok, YouTube, a friend or family member, at Dunkeswell airfield, somewhere else). The answer arrives in the booking email as `found_via`, and if someone picks one and sends by WhatsApp instead, the pre-filled message gets a "Found you via" line. Leaving it blank changes nothing. Bumped the `redesign.css?v=` cache version so returning visitors get the dropdown styling.
+
 ## 2026-12-12 · 29c354e
 
 **Files:** `best-skydive-devon/index.html`, `dunkeswell-skydiving/index.html`, `highest-skydive-uk/index.html`, `index.html`, `js/consent.js`, `nervous-first-time-skydive/index.html`, `privacy/index.html`, `skydive-devon/index.html`, `skydive-honiton/index.html`, `skydive-salisbury/index.html`, `skydive-somerset/index.html`, `skydive-south-west/index.html`, `skydiving-for-the-first-time/index.html`, `thank-you.html`
