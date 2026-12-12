@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-12 · e73ae6d
+
+**Files:** `best-skydive-devon/index.html`, `dunkeswell-skydiving/index.html`, `highest-skydive-uk/index.html`, `index.html`, `js/consent.js`, `nervous-first-time-skydive/index.html`, `privacy/index.html`, `skydive-devon/index.html`, `skydive-honiton/index.html`, `skydive-salisbury/index.html`, `skydive-somerset/index.html`, `skydive-south-west/index.html`, `skydiving-for-the-first-time/index.html`, `thank-you.html`
+
+**Why:** To see where visitors and enquiries come from (Google, Instagram, Facebook, TikTok, YouTube, other sites). Added Google Analytics 4 (property "Tailored Skydive", measurement ID G-98LZ3W7P7N, linked to the Google Ads account) to the existing Google tag. Like the Ads tag, it loads only after the visitor clicks Accept, so it counts consenting visitors only; Cloudflare Web Analytics still counts everyone without cookies. GA4 gets a `whatsapp_click` event for every WhatsApp tap, and a `generate_lead` event with `method` (booking_form or whatsapp) and `found_via` (the "How did you find me?" answer) when an enquiry is sent from the booking wizard. The cookie banner now asks about "cookies for adverts and analytics", and the stored choice moved to a new key (`ts-cookie-consent-v2`) so anyone who accepted the old advertising-only wording is asked again. The privacy notice now describes Google Analytics. Bumped the `consent.js?v=` cache version on every page.
+
 ## 2026-12-12 · 7ee30b9
 
 **Files:** `index.html`, `css/redesign.css`
