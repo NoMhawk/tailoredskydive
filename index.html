@@ -56,8 +56,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" referrerpolicy="no-referrer">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
 
-    <!-- Google Ads tag: loads only after cookie consent (see /js/consent.js) -->
-    <script src="/js/consent.js?v=20261212"></script>
+    <!-- Google tag (Ads + Analytics): loads only after cookie consent (see /js/consent.js) -->
+    <script src="/js/consent.js?v=20261212b"></script>
 
     <!-- Structured data -->
     <script type="application/ld+json">
@@ -1415,6 +1415,10 @@
 
         function wizStepIsOne() { return wizStep === 1; }
 
+        document.getElementById('wiz-form').addEventListener('submit', function () {
+            if (typeof window.tsTrackLead === 'function') window.tsTrackLead('booking_form', document.getElementById('book-found').value);
+        });
+
         function sendViaWhatsApp() {
             const name = document.getElementById('book-name').value.trim() || "[Name not provided]";
             const phone = document.getElementById('book-phone').value.trim() || "[Phone not provided]";
@@ -1437,6 +1441,7 @@
             if (found) lines.push("*Found you via:* " + found);
             lines.push("", "Please let me know your availability!");
             if (typeof window.tsTrackWhatsApp === 'function') window.tsTrackWhatsApp();
+            if (typeof window.tsTrackLead === 'function') window.tsTrackLead('whatsapp', found);
             window.open("https://wa.me/447817976703?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
         }
     </script>

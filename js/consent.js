@@ -1,17 +1,19 @@
-/* Tailored Skydive: cookie consent for the Google Ads tag.
-   UK GDPR / PECR: the Ads tag sets non-essential cookies, so it must not load until the visitor says yes.
-   - No choice yet: the banner shows and nothing loads from Google Ads.
-   - "Accept": gtag.js loads (Consent Mode v2 set to granted) on this and every later page.
+/* Tailored Skydive: cookie consent for the Google tag (Google Ads + Google Analytics 4).
+   UK GDPR / PECR: both set non-essential cookies, so neither may load until the visitor says yes.
+   - No choice yet: the banner shows and nothing loads from Google.
+   - "Accept": gtag.js loads (Consent Mode v2 set to granted) with Ads and GA4 on this and every later page.
    - "Reject": nothing loads. Rejecting is one click, same as accepting.
    - Any element with [data-cookie-settings] reopens the banner so people can change their mind.
    The choice is kept in localStorage (strictly necessary, so it needs no consent) and asked again after 12 months.
    Cloudflare Web Analytics sets no cookies and is not affected.
-   Taps on WhatsApp links are also reported to Google Ads as a conversion (only once the tag has loaded). */
+   Taps on WhatsApp links are also reported to Google Ads as a conversion and to GA4 as an event (only once the tag has loaded).
+   The storage key was bumped to v2 when GA4 was added, so people who accepted "advertising cookies" before are asked again. */
 (function () {
     'use strict';
 
     var ADS_ID = 'AW-18537124376';
-    var KEY = 'ts-cookie-consent';
+    var GA_ID = 'G-98LZ3W7P7N';
+    var KEY = 'ts-cookie-consent-v2';
     var MAX_AGE = 365 * 24 * 60 * 60 * 1000;
 
     // gtag stub: calls made before (or without) consent queue in dataLayer and are only sent if the tag loads.
@@ -48,6 +50,7 @@
         });
         gtag('js', new Date());
         gtag('config', ADS_ID);
+        gtag('config', GA_ID);
         var s = document.createElement('script');
         s.async = true;
         s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ADS_ID;
@@ -96,8 +99,8 @@
         box.setAttribute('aria-label', 'Cookie choice');
         box.hidden = true;
         box.innerHTML =
-            '<p><strong>Can I use advertising cookies?</strong>' +
-            'They let Google Ads tell me whether my adverts lead to bookings. Nothing loads unless you say yes. ' +
+            '<p><strong>Can I use cookies for adverts and analytics?</strong>' +
+            'Google Ads and Google Analytics tell me how people find this site and whether my adverts lead to bookings. Nothing loads unless you say yes. ' +
             '<a href="/privacy/#cookies">How I use cookies</a></p>' +
             '<div class="ts-consent-actions">' +
             '<button type="button" data-consent="denied">Reject</button>' +
@@ -142,6 +145,13 @@
     var WHATSAPP_SEND_TO = ADS_ID + '/4LNmCJq04sodEJikmIdF';
     window.tsTrackWhatsApp = function () {
         gtag('event', 'conversion', { send_to: WHATSAPP_SEND_TO, transport_type: 'beacon' });
+        gtag('event', 'whatsapp_click', { send_to: GA_ID, page_path: location.pathname, transport_type: 'beacon' });
+    };
+
+    // An enquiry was sent (booking form or the wizard's WhatsApp button). GA4 only; found_via is the optional
+    // "How did you find me?" answer, so enquiries can be broken down by source, including word of mouth.
+    window.tsTrackLead = function (method, foundVia) {
+        gtag('event', 'generate_lead', { send_to: GA_ID, method: method, found_via: foundVia || '(not given)', transport_type: 'beacon' });
     };
     document.addEventListener('click', function (e) {
         var link = e.target.closest && e.target.closest('a[href*="wa.me/"], a[href*="api.whatsapp.com/"]');
