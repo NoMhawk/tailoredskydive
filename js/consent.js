@@ -71,6 +71,8 @@
 
     var choice = readChoice();
     if (choice === 'granted') loadAds();
+    // Not granted: remove any Google cookies left over (e.g. one the tag rewrote in the moment before a Reject reload).
+    else clearAdsCookies();
 
     var CSS = '' +
         '.ts-consent{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:100;width:calc(100% - 2rem);max-width:44rem;' +
@@ -119,6 +121,13 @@
             if (v === 'granted') {
                 loadAds();
             } else {
+                // Tell the tag to stop using cookies straight away, then clear what it set.
+                gtag('consent', 'update', {
+                    ad_storage: 'denied',
+                    ad_user_data: 'denied',
+                    ad_personalization: 'denied',
+                    analytics_storage: 'denied'
+                });
                 clearAdsCookies();
                 // The tag can't be unloaded from a page it already runs on, so start afresh without it.
                 if (previous === 'granted' || loaded) location.reload();
