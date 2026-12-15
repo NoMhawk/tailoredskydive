@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-15 · 8a9e348
+
+**Files:** `favicon.ico`
+
+**Why:** Google was showing a plain globe instead of the parachute icon next to the site in search results. The site's pages tell browsers and Google that `favicon.ico` is a 48x48 icon, but the file only contained 16x16 and 32x32 images, and Google wants favicons in multiples of 48px. Rebuilt it from `icon-512.png` with 16, 32 and 48px sizes. The result in Google was also an old crawl of `http://www.tailoredskydive.com` (old title and description), so a recrawl was requested in Search Console as well.
+
 ## 2026-12-12 · 5b9a9d8
 
 **Files:** `best-skydive-devon/index.html`, `dunkeswell-skydiving/index.html`, `highest-skydive-uk/index.html`, `index.html`, `js/consent.js`, `nervous-first-time-skydive/index.html`, `privacy/index.html`, `skydive-devon/index.html`, `skydive-honiton/index.html`, `skydive-salisbury/index.html`, `skydive-somerset/index.html`, `skydive-south-west/index.html`, `skydiving-for-the-first-time/index.html`, `thank-you.html`
