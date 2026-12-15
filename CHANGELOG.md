@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-15 · 7101c0d
+
+**Files:** `favicon.ico`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`
+
+**Why:** Rich felt the little figure under the parachute in the site icon looked like a snowman. Replaced it with a single white dot where the lines meet; the blue gradient and white canopy are unchanged. Mock-ups compared the dot, a bigger dot and a letter T at Google's real size (about 18px), where all looked nearly identical; the single dot was cleanest when enlarged. All icon sizes were regenerated from the updated SVG (the master copy is `docs/brand/icon.svg` in the project files). `icon-512.png` is also the logo in the home page's structured data, so Google's icon and logo both update on its next crawl.
+
 ## 2026-12-15 · 8a9e348
 
 **Files:** `favicon.ico`
