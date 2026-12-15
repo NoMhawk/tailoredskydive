@@ -6,7 +6,7 @@ Newest first. Each entry: date, commit, files changed, and why.
 
 **Files:** `favicon.ico`
 
-**Why:** Google was showing a plain globe instead of the parachute icon next to the site in search results. The site's pages tell browsers and Google that `favicon.ico` is a 48x48 icon, but the file only contained 16x16 and 32x32 images, and Google wants favicons in multiples of 48px. Rebuilt it from `icon-512.png` with 16, 32 and 48px sizes. The result in Google was also an old crawl of `http://www.tailoredskydive.com` (old title and description), so a recrawl was requested in Search Console as well.
+**Why:** Google was showing a plain globe instead of the parachute icon next to the site in search results. The site's pages tell browsers and Google that `favicon.ico` is a 48x48 icon, but the file only contained 16x16 and 32x32 images, and Google wants favicons in multiples of 48px. Rebuilt it from `icon-512.png` with 16, 32 and 48px sizes. The result in Google was also an old crawl of `http://www.tailoredskydive.com` (old title and description), so Rich needs to request a recrawl of the home page in Search Console (URL Inspection) for the new title, description and icon to show.
 
 ## 2026-12-12 · 5b9a9d8
 
