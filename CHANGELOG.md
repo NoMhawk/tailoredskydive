@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-21 · home hero photo
+
+**Files:** `index.html`, `images/hero-freefall-over-devon.jpg` (new)
+
+**Why:** Replace home hero photo with one of Rich himself in freefall over Devon; the old photo showed a friend. Caption updated to match. The new photo is 1920x1080, so the hero image's width and height attributes and the preload link were updated too. `view1.jpg` is still used in the "Why Dunkeswell?" section and is unchanged.
+
 ## 2026-12-21 · logo-ideas
 
 **Files:** `logo-ideas/index.html`
