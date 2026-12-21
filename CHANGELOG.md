@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-21 · logo-ideas
+
+**Files:** `logo-ideas/index.html`
+
+**Why:** Rich wanted to share the logo sketches (rounds 1 to 12, in order) with a designer friend. Added as an unlinked page with a noindex, nofollow robots tag. It is not in the menu, footer or sitemap.xml, and robots.txt is unchanged.
+
 ## 2026-12-15 · 7101c0d
 
 **Files:** `favicon.ico`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`
