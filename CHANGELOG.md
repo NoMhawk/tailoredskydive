@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-22 · home page photos
+
+**Files:** `index.html`, `css/redesign.css`, `images/hero-drogue-over-devon.jpg` (new), `images/dunkeswell-from-freefall.jpg` (new)
+
+**Why:** Hero photo swapped to the shot Rich chose (freefall from above with the drogue out over Devon) and its slow zoom removed so more of the view shows. Why Dunkeswell photo replaced with one of Rich over the airfield; the old one showed a friend. The version tag on the `redesign.css` link was bumped so returning visitors get the new CSS. Photo positions set so the drogue is not cut off on wide screens and Rich is not cut off on phones.
+
 ## 2026-12-21 · home hero photo
 
 **Files:** `index.html`, `images/hero-freefall-over-devon.jpg` (new)

@@ -30,9 +30,7 @@
 .cine-media img {
     width: 100%; height: 100%;
     object-fit: cover;
-    object-position: 55% 45%;
-    transform-origin: 55% 45%;
-    animation: cine-drift 28s ease-in-out infinite alternate;
+    object-position: 55% 25%;
 }
 @keyframes cine-drift {
     from { transform: scale(1.04); }
