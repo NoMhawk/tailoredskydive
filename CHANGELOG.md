@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · 15,000ft page: "is it the highest" answer
+
+**Files:** `highest-skydive-uk/index.html`
+
+**Why:** The old answer was roundabout and called Tailored Skydive a centre.
+
 ## 2026-12-23 · 15,000ft page: "is it scarier" answer
 
 **Files:** `highest-skydive-uk/index.html`
