@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · intro line removed from "Life in the air"
+
+**Files:** `index.html`
+
+**Why:** The line called paragliding a jump, and each photo already has its own caption, so the heading is enough on its own.
+
 ## 2026-12-23 · standard tandem line removed from "Design your jump"
 
 **Files:** `index.html`
