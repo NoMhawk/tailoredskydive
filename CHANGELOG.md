@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · new "Why Dunkeswell?" photo with the coast in it
+
+**Files:** `index.html`
+
+**Why:** The old photo could have been anywhere. The old image file is kept.
+
 ## 2026-12-23 · "Why Dunkeswell?" rewritten, area links moved to the footer
 
 **Files:** `index.html`
