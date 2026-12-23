@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: photo delivery, interview and steering match the home page
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** Photos aren't promised for the same day, the interview is only for people who book photos or video, and steering is optional and guided.
+
 ## 2026-12-23 · Devon: main photo is now one of Rich
 
 **Files:** `skydive-devon/index.html`, `sitemap.xml`
