@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Honiton: "Two ways to skydive" section replaced
+
+**Files:** `skydive-honiton/index.html`
+
+**Why:** The section put another centre ahead of what this page offers. It's now about jumping with Rich from start to finish. The FAQ no longer quotes another centre's heights.
+
 ## 2026-12-23 · Honiton: garbled location sentence fixed
 
 **Files:** `skydive-honiton/index.html`
