@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · home page wording about Rich
+
+**Files:** `index.html`
+
+**Why:** The five paragraphs in the "Hi, I'm Rich Taylor" section were rewritten in shorter, clearer sentences. The facts, headings, link and layout are unchanged.
+
 ## 2026-12-23 · new logo in header, footer and sharing picture
 
 **Files:** `index.html`, `privacy/index.html` and the 10 landing pages (`best-skydive-devon`, `dunkeswell-skydiving`, `highest-skydive-uk`, `nervous-first-time-skydive`, `skydive-devon`, `skydive-honiton`, `skydive-salisbury`, `skydive-somerset`, `skydive-south-west`, `skydiving-for-the-first-time`), `css/styles.css`, `images/og-image.jpg`, `images/tailored-skydive-logo.svg` (new)
