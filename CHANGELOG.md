@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · 15,000ft is "the highest you can jump in the UK"
+
+**Files:** `highest-skydive-uk/index.html`, `index.html`, `skydive-salisbury/index.html`
+
+**Why:** Rich confirmed the claim and wanted it said plainly, not as "the highest generally offered".
+
 ## 2026-12-23 · 15,000ft page: 7,000ft card removed
 
 **Files:** `highest-skydive-uk/index.html`
