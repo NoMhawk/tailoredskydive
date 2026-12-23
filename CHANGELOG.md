@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Honiton: friends and family line
+
+**Files:** `skydive-honiton/index.html`
+
+**Why:** The line assumed people's friends and family live in Honiton.
+
 ## 2026-12-23 · Yellow "Design your jump" bar on every page
 
 **Files:** `js/redesign.js`, `css/redesign.css`, `index.html`, `best-skydive-devon/index.html`, `dunkeswell-skydiving/index.html`, `highest-skydive-uk/index.html`, `nervous-first-time-skydive/index.html`, `skydive-devon/index.html`, `skydive-honiton/index.html`, `skydive-salisbury/index.html`, `skydive-somerset/index.html`, `skydive-south-west/index.html`, `skydiving-for-the-first-time/index.html`
