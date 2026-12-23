@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · one booking link in the wide menu
+
+**Files:** `index.html`, `privacy/index.html` and the 10 landing pages (`best-skydive-devon`, `dunkeswell-skydiving`, `highest-skydive-uk`, `nervous-first-time-skydive`, `skydive-devon`, `skydive-honiton`, `skydive-salisbury`, `skydive-somerset`, `skydive-south-west`, `skydiving-for-the-first-time`)
+
+**Why:** On wide screens the menu had two links to the same booking section: a plain "Build Your Jump" link and the "Design Your Jump" button. Rich asked for the plain link to go, so only the button is left. This also gives the menu more room on tablets and phones turned sideways, where it was squashed. The phone menu is unchanged.
+
 ## 2026-12-23 · home page wording about Rich
 
 **Files:** `index.html`
