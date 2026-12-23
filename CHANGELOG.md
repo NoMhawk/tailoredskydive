@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · "rushed" instead of "production line"
+
+**Files:** `index.html`
+
+**Why:** Plainer wording, picked by Rich.
+
 ## 2026-12-23 · "Design your jump" used everywhere
 
 **Files:** `best-skydive-devon/index.html`, `dunkeswell-skydiving/index.html`, `highest-skydive-uk/index.html`, `index.html`, `nervous-first-time-skydive/index.html`, `privacy/index.html`, `skydive-devon/index.html`, `skydive-honiton/index.html`, `skydive-salisbury/index.html`, `skydive-somerset/index.html`, `skydive-south-west/index.html`, `skydiving-for-the-first-time/index.html`
