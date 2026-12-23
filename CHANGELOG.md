@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: medical form sentence
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** It went in a circle.
+
 ## 2026-12-23 · Devon: intro no longer says Rich looks after the equipment
 
 **Files:** `skydive-devon/index.html`
