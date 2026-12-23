@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: final checks step
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** "Flight line" is skydiver jargon, and the climb time is for 15,000ft.
+
 ## 2026-12-23 · Devon: "Why skydive in Devon?" is about the views
 
 **Files:** `skydive-devon/index.html`
