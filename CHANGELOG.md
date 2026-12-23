@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · "Design your jump" used everywhere
+
+**Files:** `best-skydive-devon/index.html`, `dunkeswell-skydiving/index.html`, `highest-skydive-uk/index.html`, `index.html`, `nervous-first-time-skydive/index.html`, `privacy/index.html`, `skydive-devon/index.html`, `skydive-honiton/index.html`, `skydive-salisbury/index.html`, `skydive-somerset/index.html`, `skydive-south-west/index.html`, `skydiving-for-the-first-time/index.html`
+
+**Why:** The site used both "Build your jump" and "Design your jump" for the same thing, and the phone menu listed both. It now says "Design your jump" throughout, and the phone menu has just the one button.
+
 ## 2026-12-23 · climb time given for 15,000ft only
 
 **Files:** `index.html`
