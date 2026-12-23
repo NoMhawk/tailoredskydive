@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · "Why Dunkeswell?" rewritten, area links moved to the footer
+
+**Files:** `index.html`
+
+**Why:** The section now only says what's good about Dunkeswell. The links to the Devon, Somerset, Salisbury, Honiton and Dunkeswell pages moved to the same footer lists the other pages have.
+
 ## 2026-12-23 · photo step no longer assumes everyone books photos
 
 **Files:** `index.html`
