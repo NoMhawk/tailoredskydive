@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Nervous page: weight limit, climb time and small consistency fixes
+
+**Files:** `nervous-first-time-skydive/index.html`
+
+**Why:** 95kg (15 stone), the climb time for 15,000ft, 120mph and "Design your jump" now match the other pages. "Flight line" jargon removed.
+
 ## 2026-12-23 · Nervous page: interview and photos match the agreed wording
 
 **Files:** `nervous-first-time-skydive/index.html`
