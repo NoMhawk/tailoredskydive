@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: line about 7,000ft tandems removed
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** It sent people elsewhere straight after the height choices, like the lines already removed from other pages.
+
 ## 2026-12-23 · Devon: stray capitals fixed
 
 **Files:** `skydive-devon/index.html`
