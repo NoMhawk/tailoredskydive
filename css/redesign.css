@@ -11,6 +11,7 @@
     --accent: #00B4D8;
     --accent-2: #90E0EF;
     --gold: #D4AF37;
+    --dock-bg: #FFD23F; /* helmet yellow, so the bar stands out on the dark page */
     --ink: #F3F7FB;
     --muted: #C7D2E0;
 }
@@ -353,43 +354,40 @@
     display: flex; align-items: center; gap: 1rem;
     padding: .7rem .7rem .7rem 1.2rem;
     border-radius: 1.3rem;
-    background: rgba(11,19,43,.92);
-    border: 1px solid rgba(144,224,239,.28);
-    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-    box-shadow: 0 20px 50px -15px rgba(0,0,0,.75), 0 0 0 1px rgba(0,0,0,.2);
+    background: var(--dock-bg); color: var(--sky-dark);
+    border: 2px solid rgba(255,255,255,.55);
+    box-shadow: 0 18px 45px -12px rgba(0,0,0,.8), 0 0 34px -4px rgba(255,210,63,.7);
 }
 .dock.is-shown { transform: translate(-50%, 0); }
 .dock-main { flex: 1; min-width: 0; }
-.dock-title { font-family: Outfit, sans-serif; font-weight: 800; color: #fff; font-size: 1.02rem; line-height: 1.2; }
-.dock-sub { font-size: .82rem; color: #A9B6C8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dock-title { font-family: Outfit, sans-serif; font-weight: 800; font-size: 1.02rem; line-height: 1.2; }
+.dock-sub { font-size: .82rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .dock-chips { display: flex; gap: .35rem; flex-wrap: nowrap; overflow: hidden; }
-.dock-chips span { flex: none; font-size: .78rem; font-weight: 600; color: #E2E8F0; padding: .2rem .6rem; border-radius: 999px; background: rgba(58,80,107,.6); }
-.dock-total { font-family: Outfit, sans-serif; font-weight: 800; font-size: 1.6rem; color: #fff; padding: 0 .4rem; }
+.dock-chips span { flex: none; font-size: .78rem; font-weight: 700; padding: .2rem .6rem; border-radius: 999px; background: rgba(11,19,43,.14); }
+.dock-total { font-family: Outfit, sans-serif; font-weight: 800; font-size: 1.6rem; padding: 0 .4rem; }
 .dock-total.bump { animation: wiz-bump .35s ease; }
 .dock-actions { display: flex; align-items: center; gap: .5rem; flex: none; }
 .dock-pick {
     padding: .7rem 1rem; border-radius: .9rem; font-weight: 800; font-size: .92rem;
-    color: #fff; border: 1.5px solid rgba(144,224,239,.4);
+    border: 1.5px solid rgba(11,19,43,.55);
     transition: background .2s, border-color .2s;
 }
-.dock-pick small { display: block; font-weight: 600; font-size: .75rem; color: var(--accent-2); }
-.dock-pick:hover { background: rgba(0,180,216,.15); border-color: var(--accent); }
-.dock-pick.hot { border-color: rgba(212,175,55,.6); }
-.dock-pick.hot small { color: #F2D57A; }
+.dock-pick small { display: block; font-weight: 600; font-size: .75rem; }
+.dock-pick:hover { background: rgba(255,255,255,.4); border-color: var(--sky-dark); }
 .dock-go {
     display: inline-flex; align-items: center; gap: .5rem;
     padding: .85rem 1.25rem; border-radius: .9rem;
-    background: var(--accent); color: var(--sky-dark); font-weight: 800; font-size: .95rem;
-    box-shadow: 0 10px 26px -10px rgba(0,180,216,.8);
+    background: var(--sky-dark); color: #fff; font-weight: 800; font-size: .95rem;
 }
-.dock-go:hover { background: var(--accent-2); }
-.dock-go small { font-weight: 700; opacity: .75; }
+.dock-go:hover { background: var(--sky-light); }
+.dock-go small { font-weight: 700; opacity: .85; }
 .dock-wa {
     width: 3rem; height: 3rem; border-radius: .9rem; flex: none;
     display: inline-flex; align-items: center; justify-content: center;
-    background: #059669; color: #fff; font-size: 1.4rem;
+    background: #047857; color: #fff; font-size: 1.4rem;
 }
-.dock-wa:hover { background: #10B981; }
+.dock-wa:hover { background: #059669; }
+.dock a:focus-visible, .dock button:focus-visible { outline: 3px solid var(--sky-dark); outline-offset: 2px; }
 .dock [hidden] { display: none !important; }
 body.has-dock footer { padding-bottom: 7rem; }
 

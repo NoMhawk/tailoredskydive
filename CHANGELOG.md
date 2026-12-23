@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Bright yellow "Design your jump" bar
+
+**Files:** `css/redesign.css`, `index.html`
+
+**Why:** The bar that follows you down the home page was dark on a dark page and easy to miss. It's now helmet yellow with dark text and a dark button. Same wording, buttons and behaviour.
+
 ## 2026-12-23 · new "Why Dunkeswell?" photo with the coast in it
 
 **Files:** `index.html`
