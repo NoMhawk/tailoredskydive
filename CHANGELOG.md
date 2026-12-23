@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · photo step no longer assumes everyone books photos
+
+**Files:** `index.html`
+
+**Why:** Photos and video are optional extras.
+
 ## 2026-12-23 · "It's just you and me" heading
 
 **Files:** `index.html`
