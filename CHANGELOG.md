@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · weight limit answer made plainer
+
+**Files:** `index.html`
+
+**Why:** It now gives the limit without "about" or a reason. The limit itself is the same. The FAQ structured data was updated to match.
+
 ## 2026-12-23 · lower jump answer reworded
 
 **Files:** `index.html`
