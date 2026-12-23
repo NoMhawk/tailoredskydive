@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: "Why skydive in Devon?" is about the views
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** The conveyor belt line didn't answer the question. The section now leads with the views, in the same words as the home page.
+
 ## 2026-12-23 · Devon: photos wording and "Design your jump"
 
 **Files:** `skydive-devon/index.html`
