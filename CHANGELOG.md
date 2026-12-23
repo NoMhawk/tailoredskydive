@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · "The one most people choose" for the balanced style
+
+**Files:** `index.html`
+
+**Why:** "Where most people land" sounded like a landing spot. Rich confirmed this is the most common choice.
+
 ## 2026-12-23 · "What one-to-one means" intro reworded
 
 **Files:** `index.html`
