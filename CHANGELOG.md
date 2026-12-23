@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · no more same-day photo promise on the home page
+
+**Files:** `index.html`
+
+**Why:** Three other places on the home page still promised a preview after landing and delivery the same day. Rich doesn't want to give a time in case it's busy. The FAQ structured data was updated to match.
+
 ## 2026-12-23 · photos "as soon as I can" in "Why I work one-to-one"
 
 **Files:** `index.html`
