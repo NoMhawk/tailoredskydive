@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Honiton: weight limit and climb time match the home page
+
+**Files:** `skydive-honiton/index.html`
+
+**Why:** The home page now says 95kg (15 stone), and gives the climb time for 15,000ft only.
+
 ## 2026-12-23 · Honiton: simpler directions, and book a taxi ahead
 
 **Files:** `skydive-honiton/index.html`
