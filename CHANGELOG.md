@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · one sentence removed from the home page
+
+**Files:** `index.html`
+
+**Why:** The sentence about living between Dunkeswell and Salisbury was removed from the "Hi, I'm Rich Taylor" section because it read awkwardly after the line about photo packages. The Salisbury page and the home page link to it remain.
+
 ## 2026-12-23 · one booking link in the wide menu
 
 **Files:** `index.html`, `privacy/index.html` and the 10 landing pages (`best-skydive-devon`, `dunkeswell-skydiving`, `highest-skydive-uk`, `nervous-first-time-skydive`, `skydive-devon`, `skydive-honiton`, `skydive-salisbury`, `skydive-somerset`, `skydive-south-west`, `skydiving-for-the-first-time`)
