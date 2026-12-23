@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Nervous page: interview and photos match the agreed wording
+
+**Files:** `nervous-first-time-skydive/index.html`
+
+**Why:** The interview is only for people who book photos or video, and photos aren't promised on the spot.
+
 ## 2026-12-23 · Devon: final checks step
 
 **Files:** `skydive-devon/index.html`
