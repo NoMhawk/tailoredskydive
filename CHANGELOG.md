@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · new logo in header, footer and sharing picture
+
+**Files:** `index.html`, `privacy/index.html` and the 10 landing pages (`best-skydive-devon`, `dunkeswell-skydiving`, `highest-skydive-uk`, `nervous-first-time-skydive`, `skydive-devon`, `skydive-honiton`, `skydive-salisbury`, `skydive-somerset`, `skydive-south-west`, `skydiving-for-the-first-time`), `css/styles.css`, `images/og-image.jpg`, `images/tailored-skydive-logo.svg` (new)
+
+**Why:** Rich's new logo replaces the old parachute badge and typed name in the header and footer of every page, so they match the new TS icon. The white logo was added to the main sharing picture. The tagline is kept beside the logo in the header, but hidden from 768 to 1099px and below 375px wide, where it doesn't fit. The version tag on the `styles.css` link was bumped so returning visitors get the new CSS.
+
 ## 2026-12-23 · new TS site icon
 
 **Files:** `favicon.ico`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`

@@ -57,3 +57,9 @@ h1,h2,h3,h4,h5,h6,.font-display{font-family:'Outfit',sans-serif}
 .list-decimal{list-style-type:decimal}
 .pl-6{padding-left:1.5rem}
 .mt-2{margin-top:.5rem}
+/* Logo in the header and footer */
+.logo-nav,.logo-foot{width:auto;flex-shrink:0}
+.logo-nav{height:64px}
+.logo-foot{height:80px}
+.logo-tag{display:none;max-width:150px;padding-left:12px;line-height:1.5;border-left:1px solid rgba(255,255,255,.2)}
+@media (min-width:375px) and (max-width:767px),(min-width:1100px){.logo-tag{display:block}}
