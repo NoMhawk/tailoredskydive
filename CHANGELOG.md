@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · 15,000ft page: "is it worth going higher" rewritten
+
+**Files:** `highest-skydive-uk/index.html`
+
+**Why:** The section pushed the photo and video packages. It now just gives the advice: if it's one or the other, go for the height.
+
 ## 2026-12-23 · 15,000ft page: the parachute opening and steering
 
 **Files:** `highest-skydive-uk/index.html`
