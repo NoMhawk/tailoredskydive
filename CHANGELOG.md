@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Honiton: garbled location sentence fixed
+
+**Files:** `skydive-honiton/index.html`
+
+**Why:** Two sentences had been pasted into each other with a scrap of code showing, and the paragraph said Honiton too often.
+
 ## 2026-12-23 · Honiton: main photo is now one of Rich
 
 **Files:** `skydive-honiton/index.html`, `sitemap.xml`
