@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: stray capitals fixed
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** "My advice" had a capital in the middle of a sentence.
+
 ## 2026-12-23 · Devon: weight limit and climb time match the rest of the site
 
 **Files:** `skydive-devon/index.html`
