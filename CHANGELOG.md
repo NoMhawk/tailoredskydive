@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · "Can I do a lower jump?" replaces the "right jump for you" box
+
+**Files:** `index.html`
+
+**Why:** The "Is this the right jump for you?" section raised doubt just before booking and repeated what the page already says about one-to-one. It is replaced by one short question in the FAQ, which still links to Skydive South West for anyone who wants a lower jump. The FAQ structured data was updated to match.
+
 ## 2026-12-23 · one sentence removed from the home page
 
 **Files:** `index.html`
