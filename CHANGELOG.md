@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: weight limit and climb time match the rest of the site
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** 95kg (15 stone), and the climb time is for 15,000ft.
+
 ## 2026-12-23 · Devon: photo delivery, interview and steering match the home page
 
 **Files:** `skydive-devon/index.html`
