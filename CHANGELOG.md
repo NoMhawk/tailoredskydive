@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · new TS site icon
+
+**Files:** `favicon.ico`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`
+
+**Why:** Rich chose a new TS icon, a white T and near-black S on sky blue (#00B4D8), to replace the parachute icon. `favicon.ico` contains 16, 32 and 48px sizes. File names are unchanged, so no page needed editing. `icon-512.png` is also the logo in the home page's structured data, so Google's icon and logo should both update after its next crawl. The master files are in `docs/brand/logo-2026` on Rich's PC.
+
 ## 2026-12-22 · home page photos
 
 **Files:** `index.html`, `css/redesign.css`, `images/hero-drogue-over-devon.jpg` (new), `images/dunkeswell-from-freefall.jpg` (new)
