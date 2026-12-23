@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · "What one-to-one means" intro reworded
+
+**Files:** `index.html`
+
+**Why:** The old line compared Rich with other tandems and said you meet your instructor on the day, which is true here too. It now says what Rich does: you know who you're jumping with, and your questions are answered beforehand.
+
 ## 2026-12-23 · clearer sentence about the climb
 
 **Files:** `index.html`
