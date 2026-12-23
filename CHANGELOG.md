@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: photos wording and "Design your jump"
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** "Photo and video is" was wrong, and the booking tool had three different names.
+
 ## 2026-12-23 · Devon: "a wider view"
 
 **Files:** `skydive-devon/index.html`
