@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Sitemap: home page photo list
+
+**Files:** `sitemap.xml`
+
+**Why:** The home page entry listed a photo that isn't on the page. It now lists the new coast photo.
+
 ## 2026-12-23 · Honiton: weight limit and climb time match the home page
 
 **Files:** `skydive-honiton/index.html`
