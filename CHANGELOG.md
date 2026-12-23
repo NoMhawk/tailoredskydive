@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: main photo is now one of Rich
+
+**Files:** `skydive-devon/index.html`, `sitemap.xml`
+
+**Why:** The old photo wasn't of Rich. The old image file is kept.
+
 ## 2026-12-23 · 15,000ft is "the highest you can jump in the UK"
 
 **Files:** `highest-skydive-uk/index.html`, `index.html`, `skydive-salisbury/index.html`
