@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · 15,000ft page: capital letter fixed
+
+**Files:** `highest-skydive-uk/index.html`
+
+**Why:** "My advice" had a capital in the middle of a sentence.
+
 ## 2026-12-23 · Honiton: friends and family line
 
 **Files:** `skydive-honiton/index.html`
