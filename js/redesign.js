@@ -135,5 +135,15 @@
         new IntersectionObserver(function (es) { wizardVisible = es[0].isIntersecting; update(); }, { threshold: 0.15 }).observe(wiz);
         if (foot) new IntersectionObserver(function (es) { footerVisible = es[0].isIntersecting; update(); }).observe(foot);
     }
+    /* While the cookie box is open, sit just above it so it can't cover the bar */
+    document.addEventListener('DOMContentLoaded', function () {
+        var box = document.querySelector('.ts-consent');
+        if (!box || !('ResizeObserver' in window)) return;
+        new ResizeObserver(function () {
+            var open = !box.hidden;
+            dock.classList.toggle('is-lifted', open);
+            dock.style.bottom = open ? (window.innerHeight - box.getBoundingClientRect().top + 8) + 'px' : '';
+        }).observe(box);
+    });
     render();
 })();

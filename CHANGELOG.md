@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Cookie box no longer covers the "Design your jump" bar
+
+**Files:** `css/redesign.css`, `js/redesign.js`, `index.html`
+
+**Why:** Until a visitor chose Accept or Reject, the cookie box sat on top of the bar, so first-time visitors barely saw it. The bar now sits just above the cookie box and drops back down once they choose.
+
 ## 2026-12-23 · Bright yellow "Design your jump" bar
 
 **Files:** `css/redesign.css`, `index.html`
