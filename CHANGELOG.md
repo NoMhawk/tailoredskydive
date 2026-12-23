@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · "Design your jump" bar stays on screen at the footer
+
+**Files:** `js/redesign.js`, `css/redesign.css`, `index.html`
+
+**Why:** The bar hid when you reached the footer, but there's enough room under the footer for both.
+
 ## 2026-12-23 · Cookie box no longer covers the "Design your jump" bar
 
 **Files:** `css/redesign.css`, `js/redesign.js`, `index.html`

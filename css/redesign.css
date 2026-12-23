@@ -390,7 +390,7 @@
 .dock-wa:hover { background: #059669; }
 .dock a:focus-visible, .dock button:focus-visible { outline: 3px solid var(--sky-dark); outline-offset: 2px; }
 .dock [hidden] { display: none !important; }
-body.has-dock footer { padding-bottom: 7rem; }
+body.has-dock footer { padding-bottom: 8.5rem; }
 
 @media (max-width: 640px) {
     .dock { bottom: 0; width: 100%; border-radius: 1.1rem 1.1rem 0 0; padding: .65rem .75rem calc(.65rem + env(safe-area-inset-bottom)); gap: .6rem; }

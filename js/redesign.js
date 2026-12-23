@@ -124,16 +124,14 @@
         if (typeof window.gtag === 'function') window.gtag('event', 'dock_continue', { started: started });
     });
 
-    /* Show after the hero; hide while the wizard or the footer is on screen */
-    var pastHero = false, wizardVisible = false, footerVisible = false;
-    function update() { dock.classList.toggle('is-shown', pastHero && !wizardVisible && !footerVisible); }
+    /* Show after the hero; hide while the wizard is on screen */
+    var pastHero = false, wizardVisible = false;
+    function update() { dock.classList.toggle('is-shown', pastHero && !wizardVisible); }
     if ('IntersectionObserver' in window) {
         var hero = document.getElementById('top');
         var wiz = document.getElementById('calculator');
-        var foot = document.querySelector('footer');
         new IntersectionObserver(function (es) { pastHero = !es[0].isIntersecting; update(); }, { threshold: 0, rootMargin: '0px 0px -40% 0px' }).observe(hero);
         new IntersectionObserver(function (es) { wizardVisible = es[0].isIntersecting; update(); }, { threshold: 0.15 }).observe(wiz);
-        if (foot) new IntersectionObserver(function (es) { footerVisible = es[0].isIntersecting; update(); }).observe(foot);
     }
     /* While the cookie box is open, sit just above it so it can't cover the bar */
     document.addEventListener('DOMContentLoaded', function () {
@@ -142,7 +140,10 @@
         new ResizeObserver(function () {
             var open = !box.hidden;
             dock.classList.toggle('is-lifted', open);
-            dock.style.bottom = open ? (window.innerHeight - box.getBoundingClientRect().top + 8) + 'px' : '';
+            var lift = open ? window.innerHeight - box.getBoundingClientRect().top + 8 : 0;
+            dock.style.bottom = open ? lift + 'px' : '';
+            /* Extra room under the footer so it can still be read */
+            document.body.style.paddingBottom = open ? lift + 'px' : '';
         }).observe(box);
     });
     render();
