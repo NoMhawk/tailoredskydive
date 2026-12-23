@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: safety section answers its question
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** It listed equipment without answering "Is tandem skydiving safe?". Freefall hours are also now "spent", not "made".
+
 ## 2026-12-23 · Devon: medical form sentence
 
 **Files:** `skydive-devon/index.html`
