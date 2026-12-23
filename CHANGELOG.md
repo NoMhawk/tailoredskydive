@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · clearer sentence about the climb
+
+**Files:** `index.html`
+
+**Why:** "Before the door opens" was stuck on the end of the sentence. It is now two sentences. The 15 to 20 minutes is unchanged.
+
 ## 2026-12-23 · "Four quick steps" in "Design your jump"
 
 **Files:** `index.html`
