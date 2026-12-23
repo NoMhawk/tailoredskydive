@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: intro no longer says Rich looks after the equipment
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** Rich provides the equipment rather than looking after it.
+
 ## 2026-12-23 · Devon: line about 7,000ft tandems removed
 
 **Files:** `skydive-devon/index.html`
