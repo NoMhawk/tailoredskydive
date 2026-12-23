@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · weight limit in the booking form hint matches the FAQ
+
+**Files:** `index.html`
+
+**Why:** The FAQ now says 95kg (15 stone), but the hint in the notes box still said "about 15 stone".
+
 ## 2026-12-23 · dropped the small label above the booking form heading
 
 **Files:** `index.html`
