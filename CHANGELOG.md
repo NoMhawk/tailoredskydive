@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · hand signals explained in the "Can we talk?" answer
+
+**Files:** `index.html`
+
+**Why:** The answer said "freefall" twice in one sentence. It now also says the hand signals are basic and covered in the pre-jump briefing. The FAQ structured data was updated to match.
+
 ## 2026-12-23 · weight limit answer made plainer
 
 **Files:** `index.html`
