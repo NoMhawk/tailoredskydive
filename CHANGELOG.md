@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Yellow "Design your jump" bar on every page
+
+**Files:** `js/redesign.js`, `css/redesign.css`, `index.html`, `best-skydive-devon/index.html`, `dunkeswell-skydiving/index.html`, `highest-skydive-uk/index.html`, `nervous-first-time-skydive/index.html`, `skydive-devon/index.html`, `skydive-honiton/index.html`, `skydive-salisbury/index.html`, `skydive-somerset/index.html`, `skydive-south-west/index.html`, `skydiving-for-the-first-time/index.html`
+
+**Why:** Rich wanted the bar on the other pages too. There it links to the calculator on the home page, and picking a height carries that choice across. Left off the privacy page.
+
 ## 2026-12-23 · Sitemap: home page photo list
 
 **Files:** `sitemap.xml`

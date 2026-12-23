@@ -373,6 +373,7 @@
     border: 1.5px solid rgba(11,19,43,.55);
     transition: background .2s, border-color .2s;
 }
+.dock-pick { text-align: center; line-height: 1.35; }
 .dock-pick small { display: block; font-weight: 600; font-size: .75rem; }
 .dock-pick:hover { background: rgba(255,255,255,.4); border-color: var(--sky-dark); }
 .dock-go {
@@ -404,6 +405,7 @@ body.has-dock footer { padding-bottom: 8.5rem; }
     .dock-go small { display: none; }
     .dock-wa { width: 2.8rem; height: 2.8rem; }
 }
+@media (max-width: 359px) { .dock-intro { display: none; } .dock-main { flex: 0 1 auto; } .dock-actions { flex: 1; } .dock-go { flex: 1; justify-content: center; white-space: nowrap; } }
 @media (prefers-reduced-motion: reduce) { .dock { transition: none; } }
 
 /* What one-to-one means: journey line over a sky photo */

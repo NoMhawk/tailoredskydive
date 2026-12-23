@@ -46,10 +46,20 @@
    Before they've chosen anything it offers the two heights; once they have,
    it shows their jump, the live total and a "Continue" button that takes
    them back to the step they reached. It hides while the booking wizard is
-   on screen, so it never doubles up. */
+   on screen, so it never doubles up.
+   On the other pages there is no wizard, so every button leads to the one on
+   the home page. A height picked there travels as /?height=15000#calculator. */
 (function () {
     'use strict';
-    if (typeof window.setAltitude !== 'function') return;
+    var onHome = typeof window.setAltitude === 'function';
+    var prices = { 10000: 275, 15000: 300 };
+
+    function pick(alt, cls) {
+        var inner = Number(alt).toLocaleString('en-GB') + 'ft<small>£' + prices[alt] + '</small>';
+        return onHome
+            ? '<button type="button" class="dock-pick' + cls + '" data-alt="' + alt + '">' + inner + '</button>'
+            : '<a class="dock-pick' + cls + '" href="/?height=' + alt + '#calculator">' + inner + '</a>';
+    }
 
     var started = false;
     var dock = document.createElement('aside');
@@ -67,10 +77,10 @@
             '</div>' +
         '</div>' +
         '<div class="dock-actions">' +
-            '<button type="button" class="dock-pick" data-alt="10000" data-price="275">10,000ft<small>£275</small></button>' +
-            '<button type="button" class="dock-pick hot" data-alt="15000" data-price="300">15,000ft<small>£300</small></button>' +
+            pick(10000, '') +
+            pick(15000, ' hot') +
             '<span class="dock-total" hidden></span>' +
-            '<a href="#calculator" class="dock-go"><span class="dock-go-label">Design your jump</span> <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>' +
+            '<a href="' + (onHome ? '' : '/') + '#calculator" class="dock-go"><span class="dock-go-label">Design your jump</span> <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>' +
             '<a class="dock-wa" href="https://wa.me/447817976703" target="_blank" rel="noopener noreferrer" aria-label="Message me on WhatsApp"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i></a>' +
         '</div>';
     document.body.appendChild(dock);
@@ -111,16 +121,18 @@
         };
     });
 
-    dock.querySelectorAll('.dock-pick').forEach(function (b) {
+    if (onHome) dock.querySelectorAll('.dock-pick').forEach(function (b) {
         b.addEventListener('click', function () {
-            window.setAltitude(Number(b.dataset.alt), Number(b.dataset.price));
+            window.setAltitude(Number(b.dataset.alt), prices[b.dataset.alt]);
             if (window.wizStepIsOne && window.wizStepIsOne()) window.goToStep(2, false);
             document.getElementById('calculator').scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
     });
     $('.dock-go').addEventListener('click', function (e) {
-        e.preventDefault();
-        document.getElementById('calculator').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (onHome) {
+            e.preventDefault();
+            document.getElementById('calculator').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
         if (typeof window.gtag === 'function') window.gtag('event', 'dock_continue', { started: started });
     });
 
@@ -128,10 +140,10 @@
     var pastHero = false, wizardVisible = false;
     function update() { dock.classList.toggle('is-shown', pastHero && !wizardVisible); }
     if ('IntersectionObserver' in window) {
-        var hero = document.getElementById('top');
+        var hero = document.getElementById('top') || document.querySelector('main > header');
         var wiz = document.getElementById('calculator');
-        new IntersectionObserver(function (es) { pastHero = !es[0].isIntersecting; update(); }, { threshold: 0, rootMargin: '0px 0px -40% 0px' }).observe(hero);
-        new IntersectionObserver(function (es) { wizardVisible = es[0].isIntersecting; update(); }, { threshold: 0.15 }).observe(wiz);
+        if (hero) new IntersectionObserver(function (es) { pastHero = !es[0].isIntersecting; update(); }, { threshold: 0, rootMargin: '0px 0px -40% 0px' }).observe(hero);
+        if (wiz) new IntersectionObserver(function (es) { wizardVisible = es[0].isIntersecting; update(); }, { threshold: 0.15 }).observe(wiz);
     }
     /* While the cookie box is open, sit just above it so it can't cover the bar */
     document.addEventListener('DOMContentLoaded', function () {
@@ -147,4 +159,12 @@
         }).observe(box);
     });
     render();
+
+    /* Arriving from another page with a height already picked */
+    var picked = onHome && new URLSearchParams(location.search).get('height');
+    if (prices[picked]) {
+        window.setAltitude(Number(picked), prices[picked]);
+        window.goToStep(2, false);
+        if (history.replaceState) history.replaceState(null, '', '/#calculator');
+    }
 })();
