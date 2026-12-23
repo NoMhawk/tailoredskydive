@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · "Four quick steps" in "Design your jump"
+
+**Files:** `index.html`
+
+**Why:** It said "Four quick questions", but there are three questions and the fourth step is contact details.
+
 ## 2026-12-23 · intro line removed from "Life in the air"
 
 **Files:** `index.html`
