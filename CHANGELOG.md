@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · dropped the small label above the booking form heading
+
+**Files:** `index.html`
+
+**Why:** After the "Design your jump" change the label said the same as the heading straight below it.
+
 ## 2026-12-23 · "rushed" instead of "production line"
 
 **Files:** `index.html`
