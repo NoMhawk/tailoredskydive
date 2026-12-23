@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · 15,000ft page: "is it scarier" answer
+
+**Files:** `highest-skydive-uk/index.html`
+
+**Why:** Nerves aren't normal because things are explained. The two ideas are now separate.
+
 ## 2026-12-23 · 15,000ft page: weight limit, climb time and freefall time match the rest of the site
 
 **Files:** `highest-skydive-uk/index.html`
