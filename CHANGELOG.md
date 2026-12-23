@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · lower jump answer reworded
+
+**Files:** `index.html`
+
+**Why:** "Simpler" played down Skydive South West's jumps and "pass you over" sounded like being ignored. The FAQ structured data was updated to match.
+
 ## 2026-12-23 · pre-jump interview explained in the FAQ
 
 **Files:** `index.html`
