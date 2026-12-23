@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Honiton: main photo is now one of Rich
+
+**Files:** `skydive-honiton/index.html`, `sitemap.xml`
+
+**Why:** The old photo wasn't of Rich. The new one shows Rich and a passenger in freefall with Dunkeswell Airfield below. The old image file is kept.
+
 ## 2026-12-23 · "Design your jump" bar stays on screen at the footer
 
 **Files:** `js/redesign.js`, `css/redesign.css`, `index.html`
