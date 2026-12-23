@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · 15,000ft page: weight limit, climb time and freefall time match the rest of the site
+
+**Files:** `highest-skydive-uk/index.html`
+
+**Why:** 95kg (15 stone), the climb time for 15,000ft only, and "up to about 60 seconds" of freefall are the agreed wordings.
+
 ## 2026-12-23 · 15,000ft page: capital letter fixed
 
 **Files:** `highest-skydive-uk/index.html`
