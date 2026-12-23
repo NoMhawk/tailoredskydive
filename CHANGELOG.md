@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · standard tandem line removed from "Design your jump"
+
+**Files:** `index.html`
+
+**Why:** The line under the height choices pointed people to a different jump while they were choosing one. The "Can I do a lower jump?" question in the FAQ now covers it, so the Skydive South West link stays there only.
+
 ## 2026-12-23 · "Can I do a lower jump?" replaces the "right jump for you" box
 
 **Files:** `index.html`
