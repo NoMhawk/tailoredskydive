@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · shorter privacy line on the booking form
+
+**Files:** `index.html`
+
+**Why:** The line explained how details reach Rich and said they were used "only" to arrange the jump, which didn't match the privacy notice. The notice already covers all of it, so the form now has just a link to it.
+
 ## 2026-12-23 · hand signals explained in the "Can we talk?" answer
 
 **Files:** `index.html`
