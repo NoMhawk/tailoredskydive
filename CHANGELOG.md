@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · 15,000ft page: 7,000ft card removed
+
+**Files:** `highest-skydive-uk/index.html`
+
+**Why:** Rich doesn't offer 7,000ft. The comparison is now between the two heights on offer, and the line pointing elsewhere for 7,000ft has gone too.
+
 ## 2026-12-23 · 15,000ft page: "new to the area" paragraph removed
 
 **Files:** `highest-skydive-uk/index.html`
