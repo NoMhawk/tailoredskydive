@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · 15,000ft page: "new to the area" paragraph removed
+
+**Files:** `highest-skydive-uk/index.html`
+
+**Why:** It wasn't related to who can jump.
+
 ## 2026-12-23 · 15,000ft page: "is it worth going higher" rewritten
 
 **Files:** `highest-skydive-uk/index.html`
