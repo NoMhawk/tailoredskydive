@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Honiton: simpler directions, and book a taxi ahead
+
+**Files:** `skydive-honiton/index.html`
+
+**Why:** The road directions were wordier than needed, and Honiton is a quiet station, so people should book a taxi before they travel.
+
 ## 2026-12-23 · Honiton: "Two ways to skydive" section replaced
 
 **Files:** `skydive-honiton/index.html`
