@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · climb time given for 15,000ft only
+
+**Files:** `index.html`
+
+**Why:** One climb time was given for both 10,000ft and 15,000ft, which can't be right for both. It now describes the 15,000ft climb.
+
 ## 2026-12-23 · clearer photo pop-up instruction
 
 **Files:** `index.html`
