@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · pre-jump interview explained in the FAQ
+
+**Files:** `index.html`
+
+**Why:** The answer said everyone records a video interview. It is only for people who book photos or video, and it now says what Rich asks. The FAQ structured data was updated to match.
+
 ## 2026-12-23 · no more same-day photo promise on the home page
 
 **Files:** `index.html`
