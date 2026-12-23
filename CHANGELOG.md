@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · 15,000ft page: the parachute opening and steering
+
+**Files:** `highest-skydive-uk/index.html`
+
+**Why:** The sentence squashed two limits together. It also now says steering is optional and guided.
+
 ## 2026-12-23 · 15,000ft page: "is it the highest" answer
 
 **Files:** `highest-skydive-uk/index.html`
