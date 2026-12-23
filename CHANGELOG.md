@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · Devon: "a wider view"
+
+**Files:** `skydive-devon/index.html`
+
+**Why:** A view can't be longer.
+
 ## 2026-12-23 · Devon: safety section answers its question
 
 **Files:** `skydive-devon/index.html`
