@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · clearer wording for the nervous style
+
+**Files:** `index.html`
+
+**Why:** The sentence started as a list and changed halfway. It is now two sentences.
+
 ## 2026-12-23 · "The one most people choose" for the balanced style
 
 **Files:** `index.html`
