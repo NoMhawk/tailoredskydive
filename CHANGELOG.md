@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · photos "as soon as I can" in "Why I work one-to-one"
+
+**Files:** `index.html`
+
+**Why:** The old line said photos are shown to everyone afterwards. Not everyone books them, and they can't always be shown straight away.
+
 ## 2026-12-23 · clearer wording for the nervous style
 
 **Files:** `index.html`
