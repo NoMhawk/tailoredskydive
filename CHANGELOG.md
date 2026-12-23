@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · "It's just you and me" heading
+
+**Files:** `index.html`
+
+**Why:** "A personal, unhurried jump" sat right above "it shouldn't feel rushed", which said the same thing twice.
+
 ## 2026-12-23 · weight limit in the booking form hint matches the FAQ
 
 **Files:** `index.html`
