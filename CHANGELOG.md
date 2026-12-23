@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, commit, files changed, and why.
 
+## 2026-12-23 · clearer photo pop-up instruction
+
+**Files:** `index.html`
+
+**Why:** "Click anywhere outside or the X button to close preview" was clumsy.
+
 ## 2026-12-23 · shorter privacy line on the booking form
 
 **Files:** `index.html`
