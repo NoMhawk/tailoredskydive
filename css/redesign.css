@@ -391,19 +391,19 @@
 .dock-wa:hover { background: #059669; }
 .dock a:focus-visible, .dock button:focus-visible { outline: 3px solid var(--sky-dark); outline-offset: 2px; }
 .dock [hidden] { display: none !important; }
-body.has-dock footer { padding-bottom: 8.5rem; }
+body.has-dock footer { padding-bottom: 7rem; }
 
 @media (max-width: 640px) {
-    .dock { bottom: 0; width: 100%; border-radius: 1.1rem 1.1rem 0 0; padding: .65rem .75rem calc(.65rem + env(safe-area-inset-bottom)); gap: .6rem; }
-    .dock.is-lifted { width: calc(100% - 1rem); border-radius: 1.1rem; padding-bottom: .65rem; }
+    .dock { bottom: 0; width: 100%; border-radius: 1.1rem 1.1rem 0 0; padding: .35rem .6rem calc(.35rem + env(safe-area-inset-bottom)); gap: .5rem; }
+    .dock.is-lifted { width: calc(100% - 1rem); border-radius: 1.1rem; padding-bottom: .35rem; }
     .dock-title { font-size: .95rem; }
     .dock-pick { display: none; }
     .dock-intro .dock-sub { display: none; }
     .dock-chips span:nth-child(n+2) { display: none; }
     .dock-total { font-size: 1.3rem; padding: 0; }
-    .dock-go { padding: .8rem 1rem; font-size: .9rem; }
+    .dock-go { min-height: 2.5rem; padding: 0 .9rem; font-size: .88rem; white-space: nowrap; }
     .dock-go small { display: none; }
-    .dock-wa { width: 2.8rem; height: 2.8rem; }
+    .dock-wa { width: 2.5rem; height: 2.5rem; font-size: 1.25rem; }
 }
 @media (max-width: 359px) { .dock-intro { display: none; } .dock-main { flex: 0 1 auto; } .dock-actions { flex: 1; } .dock-go { flex: 1; justify-content: center; white-space: nowrap; } }
 @media (prefers-reduced-motion: reduce) { .dock { transition: none; } }
