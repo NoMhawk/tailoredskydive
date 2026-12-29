@@ -152,7 +152,7 @@
         new ResizeObserver(function () {
             var open = !box.hidden;
             dock.classList.toggle('is-lifted', open);
-            var lift = open ? window.innerHeight - box.getBoundingClientRect().top + 8 : 0;
+            var lift = open ? window.innerHeight - box.getBoundingClientRect().top + 4 : 0;
             dock.style.bottom = open ? lift + 'px' : '';
             /* Extra room under the footer so it can still be read */
             document.body.style.paddingBottom = open ? lift + 'px' : '';

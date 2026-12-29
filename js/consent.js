@@ -75,20 +75,19 @@
     else clearAdsCookies();
 
     var CSS = '' +
-        '.ts-consent{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:100;width:calc(100% - 2rem);max-width:44rem;' +
+        '.ts-consent{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:100;width:calc(100% - 2rem);max-width:40rem;' +
         'background:rgba(11,19,43,.97);border:1px solid rgba(0,180,216,.35);border-radius:1rem;box-shadow:0 20px 40px rgba(0,0,0,.45);' +
-        'padding:1.1rem 1.25rem;color:#E5E7EB;font:400 .95rem/1.5 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.25rem}' +
+        'padding:.6rem .75rem .6rem 1rem;color:#E5E7EB;font:400 .85rem/1.35 Inter,system-ui,sans-serif;display:flex;align-items:center;gap:.6rem 1rem}' +
         '.ts-consent[hidden]{display:none}' +
-        '.ts-consent p{margin:0;flex:1 1 20rem}' +
-        '.ts-consent strong{display:block;font-family:Outfit,Inter,sans-serif;font-weight:700;color:#fff;font-size:1.05rem;margin-bottom:.15rem}' +
+        '.ts-consent p{margin:0;flex:1 1 0;min-width:0}' +
         '.ts-consent a{color:#90E0EF;text-decoration:underline}' +
         '.ts-consent a:hover{color:#fff}' +
-        '.ts-consent-actions{display:flex;gap:.6rem;flex:1 0 auto;justify-content:flex-end}' +
-        '.ts-consent button{font:700 .95rem/1 Inter,system-ui,sans-serif;padding:.75rem 1.2rem;border-radius:.75rem;cursor:pointer;flex:1 0 auto;' +
+        '.ts-consent-actions{display:flex;gap:.5rem;flex:none}' +
+        '.ts-consent button{font:700 .85rem/1 Inter,system-ui,sans-serif;min-height:2.5rem;padding:0 .9rem;border-radius:.65rem;cursor:pointer;' +
         'border:2px solid #00B4D8;background:#00B4D8;color:#0B132B;transition:background .15s,color .15s,border-color .15s}' +
         '.ts-consent button:hover{background:#90E0EF;border-color:#90E0EF}' +
         '.ts-consent button:focus-visible{outline:3px solid #fff;outline-offset:2px}' +
-        '@media (max-width:480px){.ts-consent{bottom:.5rem;width:calc(100% - 1rem);padding:1rem}}';
+        '@media (max-width:480px){.ts-consent{bottom:.4rem;width:calc(100% - .8rem);padding:.45rem .5rem .45rem .75rem;gap:.6rem;font-size:.8rem}.ts-consent-actions{gap:.4rem}.ts-consent button{padding:0 .7rem;font-size:.8rem}}';
 
     function buildBanner() {
         var style = document.createElement('style');
@@ -101,9 +100,7 @@
         box.setAttribute('aria-label', 'Cookie choice');
         box.hidden = true;
         box.innerHTML =
-            '<p><strong>Can I use cookies for adverts and analytics?</strong>' +
-            'Google Ads and Google Analytics tell me how people find this site and whether my adverts lead to bookings. Nothing loads unless you say yes. ' +
-            '<a href="/privacy/#cookies">How I use cookies</a></p>' +
+            '<p>Can I use Google cookies to measure visits and adverts? <a href="/privacy/#cookies">Details</a></p>' +
             '<div class="ts-consent-actions">' +
             '<button type="button" data-consent="denied">Reject</button>' +
             '<button type="button" data-consent="granted">Accept</button>' +
