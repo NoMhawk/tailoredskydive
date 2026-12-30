@@ -19,13 +19,16 @@ ul{padding-left:22px;margin:8px 0}li{margin:4px 0}
 a{color:var(--link)}.nav{display:flex;flex-wrap:wrap;gap:8px 20px}
 .t{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;min-width:520px;font-size:16px}
 th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--line)}th{background:var(--card)}
+.c{margin:8px 0 16px;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.c pre{margin:10px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 ui-monospace,Consolas,monospace}
+.c button{font:inherit;font-size:16px;min-height:44px;padding:8px 18px;border:1px solid var(--link);border-radius:6px;background:none;color:var(--link);cursor:pointer}
 </style>
 </head>
 <body>
 <main>
 <h1 id="full-fat-funk-tracks-in-tailored-skydive-clips">Full Fat Funk tracks in Tailored Skydive clips</h1>
-<p><strong>Version 8. Last updated 30 December 2026, 21:33 (UK time).</strong></p>
-<p class="nav"><a href="#what-we-need-next">What we need next</a> <a href="#the-tracks">The tracks</a> <a href="#what-were-sure-of">What we're sure of</a></p>
+<p><strong>Version 9. Last updated 30 December 2026, 21:40 (UK time).</strong></p>
+<p class="nav"><a href="#what-we-need-next">What we need next</a> <a href="#prompts-to-try">Prompts to try</a> <a href="#the-tracks">The tracks</a> <a href="#what-were-sure-of">What we're sure of</a></p>
 <h2 id="what-we-need-next">What we need next</h2>
 <p><strong>Most wanted: 7 more slow-motion exit tracks.</strong></p>
 <div class="t" tabindex="0"><table><thead><tr><th scope="col">Type of clip</th><th scope="col">Strong tracks we have</th><th scope="col">More we need</th><th scope="col">Feel</th></tr></thead><tbody>
@@ -55,6 +58,142 @@ th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px soli
 <tr><td>128 BPM</td><td>15 seconds</td><td>30 seconds</td></tr>
 <tr><td>140 BPM</td><td>14 seconds</td><td>27 seconds</td></tr>
 </tbody></table></div>
+<h2 id="prompts-to-try">Prompts to try</h2>
+<p>7 Suno prompts, one for each slow-motion exit track we need. Breaking Point and Wide Open are the starting point for the sound, because they were favourites for both of us. What changes is the shape: three drops, more pull-back before each one, and more room around them.</p>
+<p>Written by Claude (AI) and not tested in Suno yet, so change anything you like.</p>
+<h3 id="how-to-use-them">How to use them</h3>
+<ul>
+<li>Use Suno's custom mode. Paste <strong>Style</strong> into the style box, <strong>Structure</strong> into the lyrics box, and <strong>Leave out</strong> into the exclude box.</li>
+<li>Turn on Instrumental if it still lets you enter the structure. If it doesn't, leave it off.</li>
+<li>Suno treats the bars and times as a guide, not a rule. Pick the version with the clearest drops, even if they land somewhere else. We line the video up to wherever the drop falls.</li>
+</ul>
+<h3 id="what-to-listen-for">What to listen for</h3>
+<ul>
+<li><strong>The beat never stops</strong> in the 16 bars before each drop. We use the last 4 to 8 of those.</li>
+<li><strong>The drop is obvious.</strong> This matters most. On Breaking Point and Wide Open, the drops we use are only about 3 dB louder than the build. Aim for 6 dB, and at least 4.</li>
+<li><strong>16 bars at full energy after the drop</strong>, with no gap.</li>
+<li><strong>Two or three drops that work</strong>, not just one.</li>
+<li><strong>No voices</strong>, even wordless ones.</li>
+</ul>
+<h3 id="prompt-1-big-beat-closest-to-breaking-point-128-bpm">Prompt 1: Big beat, closest to Breaking Point, 128 BPM</h3>
+<p>Drops at about <strong>0:30, 1:30 and 2:30</strong>. About 3:08 long. The slow-motion part uses the last 5 bars (9.4 seconds) or 6 bars (11.2 seconds) of a build.</p>
+<p><strong>Style</strong></p>
+<div class="c"><button type="button">Copy</button><pre>Instrumental big beat, 128 BPM, constant tempo. Punchy live breakbeat drums, fat distorted bass riff, gritty guitar stabs, short synth hits. Fast, driving, confident. Three builds and three huge drops. Drums keep playing through every build but the bass drops out and the mix pulls right back. Each drop slams in on the first beat of the bar, with full bass and drums, much louder than the build, and stays at full energy with no breakdown.</pre></div>
+<p><strong>Structure</strong></p>
+<div class="c"><button type="button">Copy</button><pre>[Instrumental Groove 1: 8 bars, 0:00 to 0:15, drums and bass riff from the first beat, medium energy]
+[Build-Up 1: 8 bars, 0:15 to 0:30, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 1: 16 bars, 0:30 to 1:00, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 2: 8 bars, 1:00 to 1:15, drums and bass riff from the first beat, medium energy]
+[Build-Up 2: 8 bars, 1:15 to 1:30, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 2: 16 bars, 1:30 to 2:00, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 3: 8 bars, 2:00 to 2:15, drums and bass riff from the first beat, medium energy]
+[Build-Up 3: 8 bars, 2:15 to 2:30, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 3: 16 bars, 2:30 to 3:00, full bass, drums and riff, loudest part, no breakdown]
+[Outro: 4 bars, 3:00 to 3:08, short, stays on the beat]</pre></div>
+<p><strong>Leave out</strong></p>
+<div class="c"><button type="button">Copy</button><pre>vocals, vocal chops, choir, spoken word, chiptune, 80s synthwave, retro video game, orchestral trailer, ambient, long quiet breakdown, tempo change</pre></div>
+<h3 id="prompt-2-funky-big-beat-heavier-and-slower-110-bpm">Prompt 2: Funky big beat, heavier and slower, 110 BPM</h3>
+<p>Drops at about <strong>0:35, 1:45 and 2:55</strong>. About 3:38 long. The slow-motion part uses the last 5 bars (10.9 seconds) of a build.</p>
+<p><strong>Style</strong></p>
+<div class="c"><button type="button">Copy</button><pre>Instrumental funky big beat, 110 BPM, constant tempo. Heavy swaggering breakbeat, thick fuzz bass hook, chopped funk guitar, dirty organ stabs. Tough, cheeky, driving, never laid back. Three builds and three huge drops. Drums keep playing through every build but the bass drops out and the mix pulls right back. Each drop slams in on the first beat of the bar, with full bass and drums, much louder than the build, and stays at full energy with no breakdown.</pre></div>
+<p><strong>Structure</strong></p>
+<div class="c"><button type="button">Copy</button><pre>[Instrumental Groove 1: 8 bars, 0:00 to 0:17, drums and bass riff from the first beat, medium energy]
+[Build-Up 1: 8 bars, 0:17 to 0:35, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 1: 16 bars, 0:35 to 1:10, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 2: 8 bars, 1:10 to 1:27, drums and bass riff from the first beat, medium energy]
+[Build-Up 2: 8 bars, 1:27 to 1:45, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 2: 16 bars, 1:45 to 2:20, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 3: 8 bars, 2:20 to 2:37, drums and bass riff from the first beat, medium energy]
+[Build-Up 3: 8 bars, 2:37 to 2:55, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 3: 16 bars, 2:55 to 3:29, full bass, drums and riff, loudest part, no breakdown]
+[Outro: 4 bars, 3:29 to 3:38, short, stays on the beat]</pre></div>
+<p><strong>Leave out</strong></p>
+<div class="c"><button type="button">Copy</button><pre>vocals, vocal chops, choir, spoken word, chiptune, 80s synthwave, retro video game, orchestral trailer, ambient, long quiet breakdown, tempo change</pre></div>
+<h3 id="prompt-3-breakbeat-faster-132-bpm">Prompt 3: Breakbeat, faster, 132 BPM</h3>
+<p>Drops at about <strong>0:29, 1:27 and 2:25</strong>. About 3:02 long. The slow-motion part uses the last 6 bars (10.9 seconds) of a build.</p>
+<p><strong>Style</strong></p>
+<div class="c"><button type="button">Copy</button><pre>Instrumental energetic breakbeat, 132 BPM, constant tempo. Sharp chopped break drums, growling modern bass, tight percussion, short distorted guitar hits. Urgent, relentless, adrenaline. Three builds and three huge drops. Drums keep playing through every build but the bass drops out and the mix pulls right back. Each drop slams in on the first beat of the bar, with full bass and drums, much louder than the build, and stays at full energy with no breakdown.</pre></div>
+<p><strong>Structure</strong></p>
+<div class="c"><button type="button">Copy</button><pre>[Instrumental Groove 1: 8 bars, 0:00 to 0:15, drums and bass riff from the first beat, medium energy]
+[Build-Up 1: 8 bars, 0:15 to 0:29, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 1: 16 bars, 0:29 to 0:58, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 2: 8 bars, 0:58 to 1:13, drums and bass riff from the first beat, medium energy]
+[Build-Up 2: 8 bars, 1:13 to 1:27, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 2: 16 bars, 1:27 to 1:56, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 3: 8 bars, 1:56 to 2:11, drums and bass riff from the first beat, medium energy]
+[Build-Up 3: 8 bars, 2:11 to 2:25, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 3: 16 bars, 2:25 to 2:55, full bass, drums and riff, loudest part, no breakdown]
+[Outro: 4 bars, 2:55 to 3:02, short, stays on the beat]</pre></div>
+<p><strong>Leave out</strong></p>
+<div class="c"><button type="button">Copy</button><pre>vocals, vocal chops, choir, spoken word, chiptune, 80s synthwave, retro video game, orchestral trailer, ambient, long quiet breakdown, tempo change</pre></div>
+<h3 id="prompt-4-electronic-rock-closest-to-wide-open-120-bpm">Prompt 4: Electronic rock, closest to Wide Open, 120 BPM</h3>
+<p>Drops at about <strong>0:32, 1:36 and 2:40</strong>. About 3:20 long. The slow-motion part uses the last 5 bars (10.0 seconds) of a build.</p>
+<p><strong>Style</strong></p>
+<div class="c"><button type="button">Copy</button><pre>Instrumental electronic rock, 120 BPM, constant tempo. Big live rock drums, overdriven guitar riff, pulsing modern synth bass, wide power chords. Bold, open, driving, uplifting. Three builds and three huge drops. Drums keep playing through every build but the bass drops out and the mix pulls right back. Each drop slams in on the first beat of the bar, with full bass and drums, much louder than the build, and stays at full energy with no breakdown.</pre></div>
+<p><strong>Structure</strong></p>
+<div class="c"><button type="button">Copy</button><pre>[Instrumental Groove 1: 8 bars, 0:00 to 0:16, drums and bass riff from the first beat, medium energy]
+[Build-Up 1: 8 bars, 0:16 to 0:32, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 1: 16 bars, 0:32 to 1:04, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 2: 8 bars, 1:04 to 1:20, drums and bass riff from the first beat, medium energy]
+[Build-Up 2: 8 bars, 1:20 to 1:36, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 2: 16 bars, 1:36 to 2:08, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 3: 8 bars, 2:08 to 2:24, drums and bass riff from the first beat, medium energy]
+[Build-Up 3: 8 bars, 2:24 to 2:40, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 3: 16 bars, 2:40 to 3:12, full bass, drums and riff, loudest part, no breakdown]
+[Outro: 4 bars, 3:12 to 3:20, short, stays on the beat]</pre></div>
+<p><strong>Leave out</strong></p>
+<div class="c"><button type="button">Copy</button><pre>vocals, vocal chops, choir, spoken word, chiptune, 80s synthwave, retro video game, orchestral trailer, ambient, long quiet breakdown, tempo change</pre></div>
+<h3 id="prompt-5-electronic-rock-faster-and-rawer-135-bpm">Prompt 5: Electronic rock, faster and rawer, 135 BPM</h3>
+<p>Drops at about <strong>0:28, 1:25 and 2:22</strong>. About 2:58 long. The slow-motion part uses the last 6 bars (10.7 seconds) of a build.</p>
+<p><strong>Style</strong></p>
+<div class="c"><button type="button">Copy</button><pre>Instrumental high-energy electronic rock, 135 BPM, constant tempo. Pounding live drums, raw palm-muted guitar riff, distorted electronic bass, crashing open chords. Fierce, urgent, exciting. Three builds and three huge drops. Drums keep playing through every build but the bass drops out and the mix pulls right back. Each drop slams in on the first beat of the bar, with full bass and drums, much louder than the build, and stays at full energy with no breakdown.</pre></div>
+<p><strong>Structure</strong></p>
+<div class="c"><button type="button">Copy</button><pre>[Instrumental Groove 1: 8 bars, 0:00 to 0:14, drums and bass riff from the first beat, medium energy]
+[Build-Up 1: 8 bars, 0:14 to 0:28, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 1: 16 bars, 0:28 to 0:57, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 2: 8 bars, 0:57 to 1:11, drums and bass riff from the first beat, medium energy]
+[Build-Up 2: 8 bars, 1:11 to 1:25, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 2: 16 bars, 1:25 to 1:54, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 3: 8 bars, 1:54 to 2:08, drums and bass riff from the first beat, medium energy]
+[Build-Up 3: 8 bars, 2:08 to 2:22, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 3: 16 bars, 2:22 to 2:51, full bass, drums and riff, loudest part, no breakdown]
+[Outro: 4 bars, 2:51 to 2:58, short, stays on the beat]</pre></div>
+<p><strong>Leave out</strong></p>
+<div class="c"><button type="button">Copy</button><pre>vocals, vocal chops, choir, spoken word, chiptune, 80s synthwave, retro video game, orchestral trailer, ambient, long quiet breakdown, tempo change</pre></div>
+<h3 id="prompt-6-drum-and-bass-with-rock-guitar-174-bpm">Prompt 6: Drum and bass with rock guitar, 174 BPM</h3>
+<p>Drops at about <strong>0:22, 1:06 and 1:50</strong>. About 2:18 long. The slow-motion part uses the last 7 bars (9.7 seconds) or 8 bars (11.0 seconds) of a build.</p>
+<p><strong>Style</strong></p>
+<div class="c"><button type="button">Copy</button><pre>Instrumental drum and bass with rock guitars, 174 BPM, constant tempo. Crisp rolling breakbeat, deep reese bass, crunchy guitar riff, bright chord stabs. Fast, powerful, uplifting. Three builds and three huge drops. Drums keep playing through every build but the bass drops out and the mix pulls right back. Each drop slams in on the first beat of the bar, with full bass and drums, much louder than the build, and stays at full energy with no breakdown.</pre></div>
+<p><strong>Structure</strong></p>
+<div class="c"><button type="button">Copy</button><pre>[Instrumental Groove 1: 8 bars, 0:00 to 0:11, drums and bass riff from the first beat, medium energy]
+[Build-Up 1: 8 bars, 0:11 to 0:22, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 1: 16 bars, 0:22 to 0:44, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 2: 8 bars, 0:44 to 0:55, drums and bass riff from the first beat, medium energy]
+[Build-Up 2: 8 bars, 0:55 to 1:06, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 2: 16 bars, 1:06 to 1:28, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 3: 8 bars, 1:28 to 1:39, drums and bass riff from the first beat, medium energy]
+[Build-Up 3: 8 bars, 1:39 to 1:50, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 3: 16 bars, 1:50 to 2:12, full bass, drums and riff, loudest part, no breakdown]
+[Outro: 4 bars, 2:12 to 2:18, short, stays on the beat]</pre></div>
+<p><strong>Leave out</strong></p>
+<div class="c"><button type="button">Copy</button><pre>vocals, vocal chops, choir, spoken word, chiptune, 80s synthwave, retro video game, orchestral trailer, ambient, long quiet breakdown, tempo change</pre></div>
+<h3 id="prompt-7-heavy-trip-hop-rock-the-wild-card-100-bpm">Prompt 7: Heavy trip-hop rock (the wild card), 100 BPM</h3>
+<p>Drops at about <strong>0:38, 1:55 and 3:12</strong>. About 4:00 long. The slow-motion part uses the last 4 bars (9.6 seconds) of a build.</p>
+<p><strong>Style</strong></p>
+<div class="c"><button type="button">Copy</button><pre>Instrumental heavy trip-hop rock, 100 BPM, constant tempo. Huge hard-hitting breakbeat, menacing distorted bass, gritty guitar riff, tense string stabs. Dark, muscular, driving, never chilled. Three builds and three huge drops. Drums keep playing through every build but the bass drops out and the mix pulls right back. Each drop slams in on the first beat of the bar, with full bass and drums, much louder than the build, and stays at full energy with no breakdown.</pre></div>
+<p><strong>Structure</strong></p>
+<div class="c"><button type="button">Copy</button><pre>[Instrumental Groove 1: 8 bars, 0:00 to 0:19, drums and bass riff from the first beat, medium energy]
+[Build-Up 1: 8 bars, 0:19 to 0:38, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 1: 16 bars, 0:38 to 1:17, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 2: 8 bars, 1:17 to 1:36, drums and bass riff from the first beat, medium energy]
+[Build-Up 2: 8 bars, 1:36 to 1:55, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 2: 16 bars, 1:55 to 2:34, full bass, drums and riff, loudest part, no breakdown]
+[Instrumental Groove 3: 8 bars, 2:34 to 2:53, drums and bass riff from the first beat, medium energy]
+[Build-Up 3: 8 bars, 2:53 to 3:12, drums keep running, bass out, mix pulled back, tension rising every bar]
+[Drop 3: 16 bars, 3:12 to 3:50, full bass, drums and riff, loudest part, no breakdown]
+[Outro: 4 bars, 3:50 to 4:00, short, stays on the beat]</pre></div>
+<p><strong>Leave out</strong></p>
+<div class="c"><button type="button">Copy</button><pre>vocals, vocal chops, choir, spoken word, chiptune, 80s synthwave, retro video game, orchestral trailer, ambient, long quiet breakdown, tempo change</pre></div>
 <h2 id="the-tracks">The tracks</h2>
 <p>40 tracks, most used first.</p>
 <ul>
@@ -548,5 +687,11 @@ th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px soli
 <li><strong>We only use Full Fat Funk music, and credit you in every post.</strong></li>
 </ul>
 </main>
+<script>
+document.querySelectorAll(".c button").forEach(function(b){b.addEventListener("click",function(){
+var p=b.nextElementSibling;function say(t){b.textContent=t;setTimeout(function(){b.textContent="Copy"},2000)}
+function pick(){var s=getSelection(),r=document.createRange();r.selectNodeContents(p);s.removeAllRanges();s.addRange(r);say("Selected, now copy it")}
+if(navigator.clipboard)navigator.clipboard.writeText(p.textContent).then(function(){say("Copied")},pick);else pick()})});
+</script>
 </body>
 </html>
