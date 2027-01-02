@@ -315,6 +315,34 @@
 .wiz-fields input:focus, .wiz-fields textarea:focus, .wiz-fields select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0,180,216,.2); }
 .wiz-fields select { appearance: none; cursor: pointer; padding-right: 2.5rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2390E0EF' stroke-width='2' fill='none'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; }
 .wiz-fields select option { background: #0B132B; color: #fff; }
+/* Date picker (js/open-dates.js): only open days can be chosen */
+.dates { display: grid; gap: .4rem; align-content: start; font-size: .9rem; font-weight: 600; color: #E2E8F0; }
+.dates-open {
+    display: flex; align-items: center; justify-content: space-between; gap: .75rem;
+    width: 100%; text-align: left;
+    background: rgba(11,19,43,.8);
+    border: 1.5px solid rgba(58,80,107,.9);
+    border-radius: .8rem;
+    padding: .8rem 1rem;
+    font-size: 1rem; font-weight: 400; color: #A9B6C8;
+}
+.dates-open.is-set { color: #fff; }
+.dates-open i { color: var(--accent-2); }
+.dates-panel { background: rgba(11,19,43,.8); border: 1.5px solid rgba(58,80,107,.9); border-radius: .8rem; padding: 1rem; }
+.dates-panel[hidden] { display: none; }
+.dates-panel > div { max-width: 24rem; margin-left: auto; margin-right: auto; }
+.dates-head, .dates-foot { display: flex; align-items: center; justify-content: space-between; }
+.dates-head button { width: 2.75rem; height: 2.75rem; border-radius: .7rem; font-size: 1.6rem; line-height: 1; color: var(--accent-2); }
+.dates-head button:disabled { opacity: .25; }
+.dates-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: .25rem; text-align: center; }
+.dates-week { font-size: .78rem; color: #94A3B8; margin-bottom: .25rem; }
+.dates-days button { height: 2.6rem; border-radius: .6rem; font-weight: 700; color: #fff; background: rgba(0,180,216,.18); }
+.dates-days button:disabled { background: none; color: #56657B; font-weight: 400; cursor: not-allowed; }
+.dates-days button[aria-pressed="true"] { background: var(--accent); color: var(--sky-dark); }
+.dates-foot { margin-top: .75rem; font-size: .82rem; color: #A9B6C8; }
+.dates-done { padding: .55rem 1.1rem; border-radius: .7rem; font-weight: 700; color: var(--accent-2); border: 1px solid rgba(144,224,239,.35); }
+@media (hover: hover) { .dates-days button:not(:disabled):not([aria-pressed="true"]):hover, .dates-head button:not(:disabled):hover, .dates-done:hover { background: rgba(0,180,216,.35); } }
+.dates button:focus-visible, .dates-panel button:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 .opt-tag { font-weight: 500; color: #94A3B8; font-size: .78rem; margin-left: .3rem; }
 
 .wiz-send { display: grid; gap: .75rem; margin-top: 1.5rem; }
