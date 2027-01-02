@@ -52,7 +52,7 @@
     <link rel="preload" as="image" href="/images/hero-drogue-over-devon.jpg" fetchpriority="high">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css?v=20261223">
-    <link rel="stylesheet" href="/css/redesign.css?v=20270102">
+    <link rel="stylesheet" href="/css/redesign.css?v=20270102b">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" referrerpolicy="no-referrer">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
 
@@ -811,6 +811,16 @@
                 <!-- Step 2 -->
                 <div class="wiz-step" data-step="2" hidden>
                     <h3 class="wiz-q" tabindex="-1">Do you want photos and video?</h3>
+                    <details class="cam-vid">
+                        <summary>
+                            <span class="cam-thumb"><img src="/images/handycam-vs-outside-camera.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"><i aria-hidden="true" class="fa-solid fa-play"></i></span>
+                            <span class="cam-text"><strong>Handycam or outside camera?</strong><span>Watch the difference (50 seconds)</span></span>
+                        </summary>
+                        <video controls playsinline preload="none" width="1280" height="720" poster="/images/handycam-vs-outside-camera.webp" aria-label="Video with music comparing handycam and outside camera footage of a tandem skydive" aria-describedby="cam-vid-desc">
+                            <source src="/videos/handycam-vs-outside-camera.mp4" type="video/mp4">
+                        </video>
+                        <p id="cam-vid-desc">The handycam is on my wrist: your face, your reactions and the canopy ride. The outside camera is a camera flyer filming you from the air. The opening shot is an illustration.</p>
+                    </details>
                     <div class="wiz-options wiz-3">
                         <button type="button" class="wiz-opt" data-group="media" data-value="none" data-price="0">
                             <span class="opt-art opt-art-none"><i aria-hidden="true" class="fa-solid fa-eye"></i></span>
@@ -1435,7 +1445,7 @@
     </script>
 
 
-    <script src="/js/redesign.js?v=20261229" defer></script>
+    <script src="/js/redesign.js?v=20270102" defer></script>
     <script src="/js/open-dates.js?v=20270102" defer></script>
 
     <!-- Cloudflare Web Analytics -->

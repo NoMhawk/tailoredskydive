@@ -41,6 +41,24 @@
     });
 })();
 
+/* ---------------- Camera comparison video ----------------
+   Opening the row plays it. Closing it, or moving to another step, pauses it. */
+(function () {
+    'use strict';
+    var box = document.querySelector('.cam-vid');
+    if (!box) return;
+    var video = box.querySelector('video');
+    box.addEventListener('toggle', function () {
+        if (!box.open) { video.pause(); return; }
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+    });
+    var step = box.closest('.wiz-step');
+    if (step && 'MutationObserver' in window) {
+        new MutationObserver(function () { if (step.hidden) video.pause(); }).observe(step, { attributes: true, attributeFilter: ['hidden'] });
+    }
+})();
+
 /* ---------------- Live jump dock ----------------
    A slim bar that follows the visitor once they've scrolled past the hero.
    Before they've chosen anything it offers the two heights; once they have,

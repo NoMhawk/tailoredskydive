@@ -245,6 +245,20 @@
 @keyframes wiz-in { from { opacity: 0; transform: translateX(18px); } }
 .wiz-q { font-family: Outfit, sans-serif; font-weight: 800; color: #fff; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 1.25rem; outline: none; }
 
+.cam-vid { margin-bottom: 1.1rem; border: 1px solid rgba(58,80,107,.8); border-radius: 1rem; background: rgba(11,19,43,.45); overflow: hidden; }
+.cam-vid summary { display: flex; align-items: center; gap: .9rem; padding: .55rem; cursor: pointer; list-style: none; }
+.cam-vid summary::-webkit-details-marker { display: none; }
+.cam-vid summary:hover strong { color: var(--accent-2); }
+.cam-vid summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 1rem; }
+.cam-thumb { position: relative; flex: none; width: 6.5rem; aspect-ratio: 16 / 9; border-radius: .6rem; overflow: hidden; }
+.cam-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.cam-thumb i { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 1.25rem; background: rgba(11,19,43,.35); }
+.cam-text { display: grid; gap: .1rem; line-height: 1.35; }
+.cam-text strong { color: #fff; }
+.cam-text span { color: #CBD5E1; font-size: .92rem; }
+.cam-vid video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0B132B; }
+.cam-vid p { padding: .7rem .9rem .85rem; color: #CBD5E1; font-size: .92rem; line-height: 1.5; }
+
 .wiz-options { display: grid; gap: 1rem; }
 @media (min-width: 640px) { .wiz-2 { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 820px) { .wiz-3 { grid-template-columns: repeat(3, 1fr); } }
