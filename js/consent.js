@@ -164,6 +164,42 @@
         if (link) window.tsTrackWhatsApp();
     }, true);
 
+    // Did this visit start from a Google advert? The ad links carry ?ad=google&kw=<the matched keyword>, and Google adds
+    // its own click ID. This only reads the page address: nothing is stored on the device, so it needs no consent.
+    // The booking form sends it as "came_from" and the wizard's WhatsApp message adds an "Advert:" line.
+    var adInfo = (function () {
+        var q = new URLSearchParams(location.search);
+        if (q.get('ad') !== 'google' && !q.get('gclid') && !q.get('gbraid') && !q.get('wbraid')) return null;
+        return { kw: (q.get('kw') || '').replace(/[^\p{L}\p{N} '&-]/gu, '').trim().slice(0, 60) };
+    })();
+    window.tsAdLabel = adInfo ? 'Google advert' + (adInfo.kw ? ' (' + adInfo.kw + ')' : '') : '';
+
+    // Carry the label to the next page when someone follows a link within the site.
+    function keepAdLabel(e) {
+        var link = e.target.closest && e.target.closest('a[href]');
+        if (!link || link.origin !== location.origin) return;
+        if (link.pathname === location.pathname && link.hash && !link.search) {
+            link.search = location.search; // same page: match the address so it scrolls instead of reloading
+            return;
+        }
+        var q = new URLSearchParams(link.search);
+        q.set('ad', 'google');
+        if (adInfo.kw) q.set('kw', adInfo.kw);
+        link.search = q.toString();
+    }
+
+    function initAdLabel() {
+        var field = document.getElementById('form-came-from');
+        if (field) { field.value = window.tsAdLabel; field.disabled = false; }
+        document.addEventListener('click', keepAdLabel, true);
+        document.addEventListener('auxclick', keepAdLabel, true);
+    }
+
+    if (adInfo) {
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAdLabel);
+        else initAdLabel();
+    }
+
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
     else init();
 })();

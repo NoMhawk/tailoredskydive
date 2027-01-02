@@ -57,7 +57,7 @@
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
 
     <!-- Google tag (Ads + Analytics): loads only after cookie consent (see /js/consent.js) -->
-    <script src="/js/consent.js?v=20261229"></script>
+    <script src="/js/consent.js?v=20270102"></script>
 
     <!-- Structured data -->
     <script type="application/ld+json">
@@ -879,6 +879,7 @@
                         <input type="hidden" name="from_name" value="Tailored Skydive Website">
                         <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
                         <input type="hidden" name="redirect" value="https://tailoredskydive.com/thank-you.html">
+                        <input type="hidden" id="form-came-from" name="came_from" value="" disabled>
                         <input type="hidden" id="form-package-details" name="package_details" value="Tailored Skydive | 10,000 ft Tandem | No Photos or Video | Style: Balanced &amp; Adventurous | Total: £275">
 
                         <div class="wiz-fields">
@@ -1437,6 +1438,7 @@
             if (dates) lines.push("*Preferred dates:* " + dates);
             if (notes) lines.push("*Notes:* " + notes);
             if (found) lines.push("*Found you via:* " + found);
+            if (window.tsAdLabel) lines.push("*Advert:* " + window.tsAdLabel);
             lines.push("", "Please let me know your availability!");
             if (typeof window.tsTrackWhatsApp === 'function') window.tsTrackWhatsApp();
             if (typeof window.tsTrackLead === 'function') window.tsTrackLead('whatsapp', found);
